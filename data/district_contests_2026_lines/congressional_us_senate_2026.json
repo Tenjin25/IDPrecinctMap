@@ -1,0 +1,43 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "meta": {
+    "office": "United States Senator",
+    "source": "20261103__id__general__precinct.csv",
+    "district_assignment": "2026 precinct contest rows",
+    "matched_precinct_keys": 986,
+    "total_precinct_keys": 986,
+    "match_coverage_pct": 100.0,
+    "weighted_vote_coverage_pct": 100.0,
+    "candidate_count": 4
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 238069,
+        "other_votes": 142548,
+        "total_votes": 380617,
+        "dem_candidate": "",
+        "rep_candidate": "Jim Risch",
+        "margin": 238069,
+        "margin_pct": 62.5482,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 164914,
+        "other_votes": 167750,
+        "total_votes": 332664,
+        "dem_candidate": "",
+        "rep_candidate": "Jim Risch",
+        "margin": 164914,
+        "margin_pct": 49.5737,
+        "winner": "REP",
+        "color": "#a50f15"
+      }
+    }
+  }
+}

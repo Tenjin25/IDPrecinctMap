@@ -1,0 +1,43 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "meta": {
+    "office": "Attorney General",
+    "source": "20261103__id__general__precinct.csv",
+    "district_assignment": "2026 precinct contest rows",
+    "matched_precinct_keys": 986,
+    "total_precinct_keys": 986,
+    "match_coverage_pct": 100.0,
+    "weighted_vote_coverage_pct": 100.0,
+    "candidate_count": 2
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 129253,
+        "rep_votes": 249206,
+        "other_votes": 0,
+        "total_votes": 378459,
+        "dem_candidate": "Lori Hickman",
+        "rep_candidate": "Raul R. Labrador",
+        "margin": 119953,
+        "margin_pct": 31.6951,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 155290,
+        "rep_votes": 173973,
+        "other_votes": 0,
+        "total_votes": 329263,
+        "dem_candidate": "Lori Hickman",
+        "rep_candidate": "Raul R. Labrador",
+        "margin": 18683,
+        "margin_pct": 5.6742,
+        "winner": "REP",
+        "color": "#fcae91"
+      }
+    }
+  }
+}

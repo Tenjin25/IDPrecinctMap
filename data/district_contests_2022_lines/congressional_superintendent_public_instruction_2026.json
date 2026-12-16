@@ -1,0 +1,43 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "superintendent_public_instruction",
+  "meta": {
+    "office": "Superintendent of Public Instruction",
+    "source": "20261103__id__general__precinct.csv",
+    "district_assignment": "2026 precinct contest rows",
+    "matched_precinct_keys": 986,
+    "total_precinct_keys": 986,
+    "match_coverage_pct": 100.0,
+    "weighted_vote_coverage_pct": 100.0,
+    "candidate_count": 3
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 110640,
+        "rep_votes": 249717,
+        "other_votes": 13451,
+        "total_votes": 373808,
+        "dem_candidate": "Becky Sundin Mitchell",
+        "rep_candidate": "Debbie Critchfield",
+        "margin": 139077,
+        "margin_pct": 37.2055,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 133751,
+        "rep_votes": 181144,
+        "other_votes": 11376,
+        "total_votes": 326271,
+        "dem_candidate": "Becky Sundin Mitchell",
+        "rep_candidate": "Debbie Critchfield",
+        "margin": 47393,
+        "margin_pct": 14.5257,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      }
+    }
+  }
+}

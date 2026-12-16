@@ -1,0 +1,1351 @@
+{
+  "year": 2026,
+  "scope": "state_house",
+  "contest_type": "state_house",
+  "meta": {
+    "office": "State House",
+    "source": "20261103__id__general__precinct.csv",
+    "candidate_count": 130,
+    "office_group": "State House",
+    "district_format": "number+seat",
+    "seat_labels": [
+      "A",
+      "B"
+    ],
+    "lines_year": 2022
+  },
+  "general": {
+    "results": {
+      "10A": {
+        "district": "10A",
+        "district_num": 10,
+        "seat": "A",
+        "dem_votes": 6487,
+        "rep_votes": 20799,
+        "other_votes": 0,
+        "total_votes": 27286,
+        "dem_candidate": "Michael Hofferber",
+        "rep_candidate": "Mike Moyle",
+        "margin": 14312,
+        "margin_pct": 52.4518,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "10B": {
+        "district": "10B",
+        "district_num": 10,
+        "seat": "B",
+        "dem_votes": 6617,
+        "rep_votes": 20666,
+        "other_votes": 0,
+        "total_votes": 27283,
+        "dem_candidate": "Beth Ann McFalls",
+        "rep_candidate": "Bruce D. Skaug",
+        "margin": 14049,
+        "margin_pct": 51.4936,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "11A": {
+        "district": "11A",
+        "district_num": 11,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 8999,
+        "other_votes": 0,
+        "total_votes": 8999,
+        "dem_candidate": "",
+        "rep_candidate": "Kent A. Marmon",
+        "margin": 8999,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "11B": {
+        "district": "11B",
+        "district_num": 11,
+        "seat": "B",
+        "dem_votes": 5360,
+        "rep_votes": 7401,
+        "other_votes": 0,
+        "total_votes": 12761,
+        "dem_candidate": "Joshua Preminger",
+        "rep_candidate": "Debbie Geyer",
+        "margin": 2041,
+        "margin_pct": 15.994,
+        "winner": "REP",
+        "color": "#fb6a4a",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        },
+        "no_data": false
+      },
+      "12A": {
+        "district": "12A",
+        "district_num": 12,
+        "seat": "A",
+        "dem_votes": 6196,
+        "rep_votes": 11014,
+        "other_votes": 0,
+        "total_votes": 17210,
+        "dem_candidate": "Sterling Barnett",
+        "rep_candidate": "Jeff Cornilles",
+        "margin": 4818,
+        "margin_pct": 27.9954,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "12B": {
+        "district": "12B",
+        "district_num": 12,
+        "seat": "B",
+        "dem_votes": 6435,
+        "rep_votes": 10844,
+        "other_votes": 0,
+        "total_votes": 17279,
+        "dem_candidate": "Curtis James",
+        "rep_candidate": "Jaron Crane",
+        "margin": 4409,
+        "margin_pct": 25.5165,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "13A": {
+        "district": "13A",
+        "district_num": 13,
+        "seat": "A",
+        "dem_votes": 6188,
+        "rep_votes": 10209,
+        "other_votes": 0,
+        "total_votes": 16397,
+        "dem_candidate": "Cliff Hohman",
+        "rep_candidate": "Brent J Crane",
+        "margin": 4021,
+        "margin_pct": 24.5228,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "13B": {
+        "district": "13B",
+        "district_num": 13,
+        "seat": "B",
+        "dem_votes": 6091,
+        "rep_votes": 10254,
+        "other_votes": 0,
+        "total_votes": 16345,
+        "dem_candidate": "Cody Gorman",
+        "rep_candidate": "Steven Tanner",
+        "margin": 4163,
+        "margin_pct": 25.4696,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "14A": {
+        "district": "14A",
+        "district_num": 14,
+        "seat": "A",
+        "dem_votes": 7284,
+        "rep_votes": 20804,
+        "other_votes": 0,
+        "total_votes": 28088,
+        "dem_candidate": "Jo Daly",
+        "rep_candidate": "Ted Hill",
+        "margin": 13520,
+        "margin_pct": 48.1344,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "14B": {
+        "district": "14B",
+        "district_num": 14,
+        "seat": "B",
+        "dem_votes": 7604,
+        "rep_votes": 20552,
+        "other_votes": 0,
+        "total_votes": 28156,
+        "dem_candidate": "Valerie Ruxton",
+        "rep_candidate": "Josh Tanner",
+        "margin": 12948,
+        "margin_pct": 45.9866,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "15A": {
+        "district": "15A",
+        "district_num": 15,
+        "seat": "A",
+        "dem_votes": 12227,
+        "rep_votes": 8749,
+        "other_votes": 0,
+        "total_votes": 20976,
+        "dem_candidate": "Steve Berch",
+        "rep_candidate": "Steve Keyser",
+        "margin": -3478,
+        "margin_pct": -16.5809,
+        "winner": "DEM",
+        "color": "#2171b5",
+        "competitiveness": {
+          "color": "#2171b5"
+        },
+        "no_data": false
+      },
+      "15B": {
+        "district": "15B",
+        "district_num": 15,
+        "seat": "B",
+        "dem_votes": 11070,
+        "rep_votes": 9688,
+        "other_votes": 0,
+        "total_votes": 20758,
+        "dem_candidate": "Jae Etchart",
+        "rep_candidate": "Dori Healey",
+        "margin": -1382,
+        "margin_pct": -6.6577,
+        "winner": "DEM",
+        "color": "#6baed6",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "no_data": false
+      },
+      "16A": {
+        "district": "16A",
+        "district_num": 16,
+        "seat": "A",
+        "dem_votes": 13778,
+        "rep_votes": 6879,
+        "other_votes": 0,
+        "total_votes": 20657,
+        "dem_candidate": "Megan Woller",
+        "rep_candidate": "Jackie Davidson",
+        "margin": -6899,
+        "margin_pct": -33.3979,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "16B": {
+        "district": "16B",
+        "district_num": 16,
+        "seat": "B",
+        "dem_votes": 14121,
+        "rep_votes": 6460,
+        "other_votes": 0,
+        "total_votes": 20581,
+        "dem_candidate": "Annie Haws",
+        "rep_candidate": "Chandler Stewart Hadraba",
+        "margin": -7661,
+        "margin_pct": -37.2237,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "17A": {
+        "district": "17A",
+        "district_num": 17,
+        "seat": "A",
+        "dem_votes": 13548,
+        "rep_votes": 6423,
+        "other_votes": 0,
+        "total_votes": 19971,
+        "dem_candidate": "John Gannon",
+        "rep_candidate": "James R Nechwedowich",
+        "margin": -7125,
+        "margin_pct": -35.6767,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "17B": {
+        "district": "17B",
+        "district_num": 17,
+        "seat": "B",
+        "dem_votes": 13288,
+        "rep_votes": 6629,
+        "other_votes": 0,
+        "total_votes": 19917,
+        "dem_candidate": "Megan Egbert",
+        "rep_candidate": "Justin Alexander Peter Hughes",
+        "margin": -6659,
+        "margin_pct": -33.4338,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "18A": {
+        "district": "18A",
+        "district_num": 18,
+        "seat": "A",
+        "dem_votes": 15570,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 15570,
+        "dem_candidate": "Ilana Rubel",
+        "rep_candidate": "",
+        "margin": -15570,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "18B": {
+        "district": "18B",
+        "district_num": 18,
+        "seat": "B",
+        "dem_votes": 14902,
+        "rep_votes": 0,
+        "other_votes": 3113,
+        "total_votes": 18015,
+        "dem_candidate": "Brooke Green",
+        "rep_candidate": "",
+        "margin": -14902,
+        "margin_pct": -82.72,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "19A": {
+        "district": "19A",
+        "district_num": 19,
+        "seat": "A",
+        "dem_votes": 20654,
+        "rep_votes": 8628,
+        "other_votes": 0,
+        "total_votes": 29282,
+        "dem_candidate": "Monica C. Church",
+        "rep_candidate": "Bryan Hopkins",
+        "margin": -12026,
+        "margin_pct": -41.0696,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "19B": {
+        "district": "19B",
+        "district_num": 19,
+        "seat": "B",
+        "dem_votes": 20701,
+        "rep_votes": 8497,
+        "other_votes": 0,
+        "total_votes": 29198,
+        "dem_candidate": "Chris Mathias",
+        "rep_candidate": "Stanley Roach",
+        "margin": -12204,
+        "margin_pct": -41.7974,
+        "winner": "DEM",
+        "color": "#08306b",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "no_data": false
+      },
+      "1A": {
+        "district": "1A",
+        "district_num": 1,
+        "seat": "A",
+        "dem_votes": 8446,
+        "rep_votes": 17307,
+        "other_votes": 0,
+        "total_votes": 25753,
+        "dem_candidate": "Karen Matthee",
+        "rep_candidate": "Jane Sauter",
+        "margin": 8861,
+        "margin_pct": 34.4076,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "1B": {
+        "district": "1B",
+        "district_num": 1,
+        "seat": "B",
+        "dem_votes": 0,
+        "rep_votes": 16545,
+        "other_votes": 9328,
+        "total_votes": 25873,
+        "dem_candidate": "",
+        "rep_candidate": "Cornel Rasor",
+        "margin": 16545,
+        "margin_pct": 63.947,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "20A": {
+        "district": "20A",
+        "district_num": 20,
+        "seat": "A",
+        "dem_votes": 8942,
+        "rep_votes": 14002,
+        "other_votes": 0,
+        "total_votes": 22944,
+        "dem_candidate": "Jennifer Stephens",
+        "rep_candidate": "Joe A Palmer",
+        "margin": 5060,
+        "margin_pct": 22.0537,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "20B": {
+        "district": "20B",
+        "district_num": 20,
+        "seat": "B",
+        "dem_votes": 8769,
+        "rep_votes": 14099,
+        "other_votes": 0,
+        "total_votes": 22868,
+        "dem_candidate": "Mary A Mosley",
+        "rep_candidate": "James D. Holtzclaw",
+        "margin": 5330,
+        "margin_pct": 23.3077,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "21A": {
+        "district": "21A",
+        "district_num": 21,
+        "seat": "A",
+        "dem_votes": 8050,
+        "rep_votes": 12548,
+        "other_votes": 0,
+        "total_votes": 20598,
+        "dem_candidate": "Camille Allan",
+        "rep_candidate": "James Petzke",
+        "margin": 4498,
+        "margin_pct": 21.8371,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "21B": {
+        "district": "21B",
+        "district_num": 21,
+        "seat": "B",
+        "dem_votes": 8361,
+        "rep_votes": 12293,
+        "other_votes": 0,
+        "total_votes": 20654,
+        "dem_candidate": "Casey Hess",
+        "rep_candidate": "Jeff Ehlers",
+        "margin": 3932,
+        "margin_pct": 19.0375,
+        "winner": "REP",
+        "color": "#fb6a4a",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        },
+        "no_data": false
+      },
+      "22A": {
+        "district": "22A",
+        "district_num": 22,
+        "seat": "A",
+        "dem_votes": 10407,
+        "rep_votes": 14629,
+        "other_votes": 0,
+        "total_votes": 25036,
+        "dem_candidate": "Loren Petty",
+        "rep_candidate": "Kelly Walton",
+        "margin": 4222,
+        "margin_pct": 16.8637,
+        "winner": "REP",
+        "color": "#fb6a4a",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        },
+        "no_data": false
+      },
+      "22B": {
+        "district": "22B",
+        "district_num": 22,
+        "seat": "B",
+        "dem_votes": 10544,
+        "rep_votes": 14535,
+        "other_votes": 0,
+        "total_votes": 25079,
+        "dem_candidate": "Amanda Easley",
+        "rep_candidate": "Jason A. Monks",
+        "margin": 3991,
+        "margin_pct": 15.9137,
+        "winner": "REP",
+        "color": "#fb6a4a",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        },
+        "no_data": false
+      },
+      "23A": {
+        "district": "23A",
+        "district_num": 23,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 15492,
+        "other_votes": 3304,
+        "total_votes": 18796,
+        "dem_candidate": "",
+        "rep_candidate": "Chris Bruce",
+        "margin": 15492,
+        "margin_pct": 82.4218,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "23B": {
+        "district": "23B",
+        "district_num": 23,
+        "seat": "B",
+        "dem_votes": 5336,
+        "rep_votes": 14701,
+        "other_votes": 0,
+        "total_votes": 20037,
+        "dem_candidate": "Joe Fuller",
+        "rep_candidate": "Shawn R Dygert",
+        "margin": 9365,
+        "margin_pct": 46.7385,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "24A": {
+        "district": "24A",
+        "district_num": 24,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 12214,
+        "other_votes": 5372,
+        "total_votes": 17586,
+        "dem_candidate": "",
+        "rep_candidate": "Clint Hostetler",
+        "margin": 12214,
+        "margin_pct": 69.453,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "24B": {
+        "district": "24B",
+        "district_num": 24,
+        "seat": "B",
+        "dem_votes": 0,
+        "rep_votes": 14654,
+        "other_votes": 0,
+        "total_votes": 14654,
+        "dem_candidate": "",
+        "rep_candidate": "Chance Requa",
+        "margin": 14654,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "25A": {
+        "district": "25A",
+        "district_num": 25,
+        "seat": "A",
+        "dem_votes": 5304,
+        "rep_votes": 9070,
+        "other_votes": 0,
+        "total_votes": 14374,
+        "dem_candidate": "Marla Palmer",
+        "rep_candidate": "Grayson Stone",
+        "margin": 3766,
+        "margin_pct": 26.2001,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "25B": {
+        "district": "25B",
+        "district_num": 25,
+        "seat": "B",
+        "dem_votes": 0,
+        "rep_votes": 8852,
+        "other_votes": 5333,
+        "total_votes": 14185,
+        "dem_candidate": "",
+        "rep_candidate": "Cherie Vollmer",
+        "margin": 8852,
+        "margin_pct": 62.4039,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "26A": {
+        "district": "26A",
+        "district_num": 26,
+        "seat": "A",
+        "dem_votes": 9694,
+        "rep_votes": 8338,
+        "other_votes": 978,
+        "total_votes": 19010,
+        "dem_candidate": "Anita Janis",
+        "rep_candidate": "Mike Pohanka",
+        "margin": -1356,
+        "margin_pct": -7.1331,
+        "winner": "DEM",
+        "color": "#6baed6",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "no_data": false
+      },
+      "26B": {
+        "district": "26B",
+        "district_num": 26,
+        "seat": "B",
+        "dem_votes": 11103,
+        "rep_votes": 7719,
+        "other_votes": 0,
+        "total_votes": 18822,
+        "dem_candidate": "Kevin Marsh",
+        "rep_candidate": "Lyle Johnstone",
+        "margin": -3384,
+        "margin_pct": -17.979,
+        "winner": "DEM",
+        "color": "#2171b5",
+        "competitiveness": {
+          "color": "#2171b5"
+        },
+        "no_data": false
+      },
+      "27A": {
+        "district": "27A",
+        "district_num": 27,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 12363,
+        "other_votes": 0,
+        "total_votes": 12363,
+        "dem_candidate": "",
+        "rep_candidate": "Douglas T Pickett",
+        "margin": 12363,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "27B": {
+        "district": "27B",
+        "district_num": 27,
+        "seat": "B",
+        "dem_votes": 0,
+        "rep_votes": 12595,
+        "other_votes": 0,
+        "total_votes": 12595,
+        "dem_candidate": "",
+        "rep_candidate": "Clay Handy",
+        "margin": 12595,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "28A": {
+        "district": "28A",
+        "district_num": 28,
+        "seat": "A",
+        "dem_votes": 6526,
+        "rep_votes": 11929,
+        "other_votes": 0,
+        "total_votes": 18455,
+        "dem_candidate": "Kim Jackman",
+        "rep_candidate": "Richard (Rick) Cheatum",
+        "margin": 5403,
+        "margin_pct": 29.2766,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "28B": {
+        "district": "28B",
+        "district_num": 28,
+        "seat": "B",
+        "dem_votes": 5801,
+        "rep_votes": 12645,
+        "other_votes": 0,
+        "total_votes": 18446,
+        "dem_candidate": "Jayson Meline",
+        "rep_candidate": "Dan Garner",
+        "margin": 6844,
+        "margin_pct": 37.1029,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "29A": {
+        "district": "29A",
+        "district_num": 29,
+        "seat": "A",
+        "dem_votes": 10142,
+        "rep_votes": 7938,
+        "other_votes": 0,
+        "total_votes": 18080,
+        "dem_candidate": "Mary Shea",
+        "rep_candidate": "Dustin W. Manwaring",
+        "margin": -2204,
+        "margin_pct": -12.1903,
+        "winner": "DEM",
+        "color": "#2171b5",
+        "competitiveness": {
+          "color": "#2171b5"
+        },
+        "no_data": false
+      },
+      "29B": {
+        "district": "29B",
+        "district_num": 29,
+        "seat": "B",
+        "dem_votes": 10036,
+        "rep_votes": 8012,
+        "other_votes": 0,
+        "total_votes": 18048,
+        "dem_candidate": "Nate Roberts",
+        "rep_candidate": "Jennifer Miles",
+        "margin": -2024,
+        "margin_pct": -11.2145,
+        "winner": "DEM",
+        "color": "#2171b5",
+        "competitiveness": {
+          "color": "#2171b5"
+        },
+        "no_data": false
+      },
+      "2A": {
+        "district": "2A",
+        "district_num": 2,
+        "seat": "A",
+        "dem_votes": 4671,
+        "rep_votes": 17863,
+        "other_votes": 0,
+        "total_votes": 22534,
+        "dem_candidate": "Birgid Niedenzu",
+        "rep_candidate": "Heather Scott",
+        "margin": 13192,
+        "margin_pct": 58.5426,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "2B": {
+        "district": "2B",
+        "district_num": 2,
+        "seat": "B",
+        "dem_votes": 4982,
+        "rep_votes": 17465,
+        "other_votes": 0,
+        "total_votes": 22447,
+        "dem_candidate": "Sabine Krier",
+        "rep_candidate": "Dale Hawkins",
+        "margin": 12483,
+        "margin_pct": 55.611,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "30A": {
+        "district": "30A",
+        "district_num": 30,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 13612,
+        "other_votes": 0,
+        "total_votes": 13612,
+        "dem_candidate": "",
+        "rep_candidate": "David Cannon",
+        "margin": 13612,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "30B": {
+        "district": "30B",
+        "district_num": 30,
+        "seat": "B",
+        "dem_votes": 4110,
+        "rep_votes": 11867,
+        "other_votes": 0,
+        "total_votes": 15977,
+        "dem_candidate": "Bree Buckingham",
+        "rep_candidate": "Ben G. Fuhriman",
+        "margin": 7757,
+        "margin_pct": 48.551,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "31A": {
+        "district": "31A",
+        "district_num": 31,
+        "seat": "A",
+        "dem_votes": 3963,
+        "rep_votes": 16116,
+        "other_votes": 0,
+        "total_votes": 20079,
+        "dem_candidate": "Kindsey Smith",
+        "rep_candidate": "Jerald Dallas Raymond",
+        "margin": 12153,
+        "margin_pct": 60.5259,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "31B": {
+        "district": "31B",
+        "district_num": 31,
+        "seat": "B",
+        "dem_votes": 4234,
+        "rep_votes": 15864,
+        "other_votes": 0,
+        "total_votes": 20098,
+        "dem_candidate": "Wendy Norman",
+        "rep_candidate": "Rod Furniss",
+        "margin": 11630,
+        "margin_pct": 57.8665,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "32A": {
+        "district": "32A",
+        "district_num": 32,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 12274,
+        "other_votes": 0,
+        "total_votes": 12274,
+        "dem_candidate": "",
+        "rep_candidate": "Stephanie Mickelsen",
+        "margin": 12274,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "32B": {
+        "district": "32B",
+        "district_num": 32,
+        "seat": "B",
+        "dem_votes": 5031,
+        "rep_votes": 12261,
+        "other_votes": 0,
+        "total_votes": 17292,
+        "dem_candidate": "Kamber Weninger",
+        "rep_candidate": "Erin Bingham",
+        "margin": 7230,
+        "margin_pct": 41.8112,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "33A": {
+        "district": "33A",
+        "district_num": 33,
+        "seat": "A",
+        "dem_votes": 7371,
+        "rep_votes": 7955,
+        "other_votes": 0,
+        "total_votes": 15326,
+        "dem_candidate": "Chance Marshall",
+        "rep_candidate": "Barbara Ehardt",
+        "margin": 584,
+        "margin_pct": 3.8105,
+        "winner": "REP",
+        "color": "#cbd5e1",
+        "competitiveness": {
+          "color": "#cbd5e1"
+        },
+        "no_data": false
+      },
+      "33B": {
+        "district": "33B",
+        "district_num": 33,
+        "seat": "B",
+        "dem_votes": 6700,
+        "rep_votes": 8393,
+        "other_votes": 0,
+        "total_votes": 15093,
+        "dem_candidate": "Todd DeVries",
+        "rep_candidate": "Marco Erickson",
+        "margin": 1693,
+        "margin_pct": 11.2171,
+        "winner": "REP",
+        "color": "#fb6a4a",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        },
+        "no_data": false
+      },
+      "34A": {
+        "district": "34A",
+        "district_num": 34,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 10018,
+        "other_votes": 0,
+        "total_votes": 10018,
+        "dem_candidate": "",
+        "rep_candidate": "Jon O Weber",
+        "margin": 10018,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "34B": {
+        "district": "34B",
+        "district_num": 34,
+        "seat": "B",
+        "dem_votes": 0,
+        "rep_votes": 9996,
+        "other_votes": 0,
+        "total_votes": 9996,
+        "dem_candidate": "",
+        "rep_candidate": "Britt Raybould",
+        "margin": 9996,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "35A": {
+        "district": "35A",
+        "district_num": 35,
+        "seat": "A",
+        "dem_votes": 6553,
+        "rep_votes": 14836,
+        "other_votes": 0,
+        "total_votes": 21389,
+        "dem_candidate": "Walter Boyd",
+        "rep_candidate": "Mike Veile",
+        "margin": 8283,
+        "margin_pct": 38.7255,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "35B": {
+        "district": "35B",
+        "district_num": 35,
+        "seat": "B",
+        "dem_votes": 6480,
+        "rep_votes": 14863,
+        "other_votes": 0,
+        "total_votes": 21343,
+        "dem_candidate": "Mary Kaufman",
+        "rep_candidate": "Joshua D. Wheeler",
+        "margin": 8383,
+        "margin_pct": 39.2775,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "3A": {
+        "district": "3A",
+        "district_num": 3,
+        "seat": "A",
+        "dem_votes": 5956,
+        "rep_votes": 19129,
+        "other_votes": 0,
+        "total_votes": 25085,
+        "dem_candidate": "Melissa Mateer",
+        "rep_candidate": "Vito Barbieri",
+        "margin": 13173,
+        "margin_pct": 52.5135,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "3B": {
+        "district": "3B",
+        "district_num": 3,
+        "seat": "B",
+        "dem_votes": 0,
+        "rep_votes": 19450,
+        "other_votes": 0,
+        "total_votes": 19450,
+        "dem_candidate": "",
+        "rep_candidate": "Jordan Redman",
+        "margin": 19450,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "4A": {
+        "district": "4A",
+        "district_num": 4,
+        "seat": "A",
+        "dem_votes": 7379,
+        "rep_votes": 11272,
+        "other_votes": 0,
+        "total_votes": 18651,
+        "dem_candidate": "Maxwell McSwain",
+        "rep_candidate": "Joe Alfieri",
+        "margin": 3893,
+        "margin_pct": 20.8729,
+        "winner": "REP",
+        "color": "#de2d26",
+        "competitiveness": {
+          "color": "#de2d26"
+        },
+        "no_data": false
+      },
+      "4B": {
+        "district": "4B",
+        "district_num": 4,
+        "seat": "B",
+        "dem_votes": 7520,
+        "rep_votes": 11230,
+        "other_votes": 0,
+        "total_votes": 18750,
+        "dem_candidate": "Aaron Hayes",
+        "rep_candidate": "Elaine Price",
+        "margin": 3710,
+        "margin_pct": 19.7867,
+        "winner": "REP",
+        "color": "#fb6a4a",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        },
+        "no_data": false
+      },
+      "5A": {
+        "district": "5A",
+        "district_num": 5,
+        "seat": "A",
+        "dem_votes": 5195,
+        "rep_votes": 15756,
+        "other_votes": 0,
+        "total_votes": 20951,
+        "dem_candidate": "Mirna Pleines",
+        "rep_candidate": "Ron Mendive",
+        "margin": 10561,
+        "margin_pct": 50.4081,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "5B": {
+        "district": "5B",
+        "district_num": 5,
+        "seat": "B",
+        "dem_votes": 5138,
+        "rep_votes": 15739,
+        "other_votes": 0,
+        "total_votes": 20877,
+        "dem_candidate": "Lee Wallace",
+        "rep_candidate": "Tony Wisniewski",
+        "margin": 10601,
+        "margin_pct": 50.7784,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "6A": {
+        "district": "6A",
+        "district_num": 6,
+        "seat": "A",
+        "dem_votes": 10960,
+        "rep_votes": 12434,
+        "other_votes": 0,
+        "total_votes": 23394,
+        "dem_candidate": "Trish Carter-Goodheart",
+        "rep_candidate": "Colton Bennett",
+        "margin": 1474,
+        "margin_pct": 6.3008,
+        "winner": "REP",
+        "color": "#fcae91",
+        "competitiveness": {
+          "color": "#fcae91"
+        },
+        "no_data": false
+      },
+      "6B": {
+        "district": "6B",
+        "district_num": 6,
+        "seat": "B",
+        "dem_votes": 10874,
+        "rep_votes": 12711,
+        "other_votes": 0,
+        "total_votes": 23585,
+        "dem_candidate": "Kathy Dawes",
+        "rep_candidate": "Brandon Mitchell",
+        "margin": 1837,
+        "margin_pct": 7.7888,
+        "winner": "REP",
+        "color": "#fcae91",
+        "competitiveness": {
+          "color": "#fcae91"
+        },
+        "no_data": false
+      },
+      "7A": {
+        "district": "7A",
+        "district_num": 7,
+        "seat": "A",
+        "dem_votes": 5708,
+        "rep_votes": 14610,
+        "other_votes": 0,
+        "total_votes": 20318,
+        "dem_candidate": "Larry Nostrant",
+        "rep_candidate": "Kyle Harris",
+        "margin": 8902,
+        "margin_pct": 43.8134,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "7B": {
+        "district": "7B",
+        "district_num": 7,
+        "seat": "B",
+        "dem_votes": 5895,
+        "rep_votes": 14476,
+        "other_votes": 0,
+        "total_votes": 20371,
+        "dem_candidate": "Pete Gertonson",
+        "rep_candidate": "Charlie Shepherd",
+        "margin": 8581,
+        "margin_pct": 42.1236,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "8A": {
+        "district": "8A",
+        "district_num": 8,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 11634,
+        "other_votes": 7502,
+        "total_votes": 19136,
+        "dem_candidate": "",
+        "rep_candidate": "Rob Beiswenger",
+        "margin": 11634,
+        "margin_pct": 60.7964,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "8B": {
+        "district": "8B",
+        "district_num": 8,
+        "seat": "B",
+        "dem_votes": 6537,
+        "rep_votes": 12665,
+        "other_votes": 0,
+        "total_votes": 19202,
+        "dem_candidate": "Jared Dawson",
+        "rep_candidate": "Brian Beckley",
+        "margin": 6128,
+        "margin_pct": 31.9133,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "9A": {
+        "district": "9A",
+        "district_num": 9,
+        "seat": "A",
+        "dem_votes": 0,
+        "rep_votes": 16425,
+        "other_votes": 0,
+        "total_votes": 16425,
+        "dem_candidate": "",
+        "rep_candidate": "John C. Shirts",
+        "margin": 16425,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      },
+      "9B": {
+        "district": "9B",
+        "district_num": 9,
+        "seat": "B",
+        "dem_votes": 4267,
+        "rep_votes": 14727,
+        "other_votes": 0,
+        "total_votes": 18994,
+        "dem_candidate": "Lupita Connor",
+        "rep_candidate": "Judy Boyle",
+        "margin": 10460,
+        "margin_pct": 55.07,
+        "winner": "REP",
+        "color": "#a50f15",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "no_data": false
+      }
+    }
+  }
+}

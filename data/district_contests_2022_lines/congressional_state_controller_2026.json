@@ -1,0 +1,43 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "state_controller",
+  "meta": {
+    "office": "State Controller",
+    "source": "20261103__id__general__precinct.csv",
+    "district_assignment": "2026 precinct contest rows",
+    "matched_precinct_keys": 986,
+    "total_precinct_keys": 986,
+    "match_coverage_pct": 100.0,
+    "weighted_vote_coverage_pct": 100.0,
+    "candidate_count": 2
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 106806,
+        "rep_votes": 267495,
+        "other_votes": 0,
+        "total_votes": 374301,
+        "dem_candidate": "Rakesh Mohan",
+        "rep_candidate": "Brandon D Woolf",
+        "margin": 160689,
+        "margin_pct": 42.9304,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 130018,
+        "rep_votes": 195605,
+        "other_votes": 0,
+        "total_votes": 325623,
+        "dem_candidate": "Rakesh Mohan",
+        "rep_candidate": "Brandon D Woolf",
+        "margin": 65587,
+        "margin_pct": 20.142,
+        "winner": "REP",
+        "color": "#de2d26"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "meta": {
+    "office": "U.S. House",
+    "source": "20261103__id__general__precinct.csv",
+    "candidate_count": 9
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 110112,
+        "rep_votes": 244717,
+        "other_votes": 26527,
+        "total_votes": 381356,
+        "dem_candidate": "Kaylee Peterson",
+        "rep_candidate": "Russ Fulcher",
+        "margin": 134605,
+        "margin_pct": 35.2964,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 133156,
+        "rep_votes": 170868,
+        "other_votes": 26643,
+        "total_votes": 330667,
+        "dem_candidate": "Ellie Gilbreath",
+        "rep_candidate": "Mike Simpson",
+        "margin": 37712,
+        "margin_pct": 11.4048,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      }
+    }
+  }
+}

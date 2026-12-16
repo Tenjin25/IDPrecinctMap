@@ -1,0 +1,43 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "meta": {
+    "office": "Governor",
+    "source": "20261103__id__general__precinct.csv",
+    "district_assignment": "2026 precinct contest rows",
+    "matched_precinct_keys": 986,
+    "total_precinct_keys": 986,
+    "match_coverage_pct": 100.0,
+    "weighted_vote_coverage_pct": 100.0,
+    "candidate_count": 7
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 102546,
+        "rep_votes": 239254,
+        "other_votes": 40136,
+        "total_votes": 381936,
+        "dem_candidate": "Terri Pickens",
+        "rep_candidate": "Brad Little",
+        "margin": 136708,
+        "margin_pct": 35.7934,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 128939,
+        "rep_votes": 169293,
+        "other_votes": 35945,
+        "total_votes": 334177,
+        "dem_candidate": "Terri Pickens",
+        "rep_candidate": "Brad Little",
+        "margin": 40354,
+        "margin_pct": 12.0756,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      }
+    }
+  }
+}

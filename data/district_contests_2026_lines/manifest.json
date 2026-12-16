@@ -263,6 +263,78 @@
       "file": "congressional_president_2024.json",
       "districts": 2,
       "office": "President of the United States"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "attorney_general",
+      "file": "congressional_attorney_general_2026.json",
+      "districts": 2,
+      "office": "Attorney General"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "governor",
+      "file": "congressional_governor_2026.json",
+      "districts": 2,
+      "office": "Governor"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "lieutenant_governor",
+      "file": "congressional_lieutenant_governor_2026.json",
+      "districts": 2,
+      "office": "Lieutenant Governor"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "secretary_of_state",
+      "file": "congressional_secretary_of_state_2026.json",
+      "districts": 2,
+      "office": "Secretary of State"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "state_controller",
+      "file": "congressional_state_controller_2026.json",
+      "districts": 2,
+      "office": "State Controller"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "state_treasurer",
+      "file": "congressional_state_treasurer_2026.json",
+      "districts": 2,
+      "office": "State Treasurer"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "superintendent_public_instruction",
+      "file": "congressional_superintendent_public_instruction_2026.json",
+      "districts": 2,
+      "office": "Superintendent of Public Instruction"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "us_house",
+      "file": "congressional_us_house_2026.json",
+      "districts": 2,
+      "office": "U.S. House"
+    },
+    {
+      "year": 2026,
+      "scope": "congressional",
+      "contest_type": "us_senate",
+      "file": "congressional_us_senate_2026.json",
+      "districts": 2,
+      "office": "United States Senator"
     }
   ]
 }

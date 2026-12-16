@@ -1,0 +1,43 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "lieutenant_governor",
+  "meta": {
+    "office": "Lieutenant Governor",
+    "source": "20261103__id__general__precinct.csv",
+    "district_assignment": "2026 precinct contest rows",
+    "matched_precinct_keys": 986,
+    "total_precinct_keys": 986,
+    "match_coverage_pct": 100.0,
+    "weighted_vote_coverage_pct": 100.0,
+    "candidate_count": 2
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 116629,
+        "rep_votes": 259105,
+        "other_votes": 0,
+        "total_votes": 375734,
+        "dem_candidate": "Eric Myricks",
+        "rep_candidate": "Scott Bedke",
+        "margin": 142476,
+        "margin_pct": 37.9194,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 140735,
+        "rep_votes": 188128,
+        "other_votes": 0,
+        "total_votes": 328863,
+        "dem_candidate": "Eric Myricks",
+        "rep_candidate": "Scott Bedke",
+        "margin": 47393,
+        "margin_pct": 14.4112,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      }
+    }
+  }
+}

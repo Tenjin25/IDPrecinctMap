@@ -1,0 +1,43 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "state_treasurer",
+  "meta": {
+    "office": "State Treasurer",
+    "source": "20261103__id__general__precinct.csv",
+    "district_assignment": "2026 precinct contest rows",
+    "matched_precinct_keys": 986,
+    "total_precinct_keys": 986,
+    "match_coverage_pct": 100.0,
+    "weighted_vote_coverage_pct": 100.0,
+    "candidate_count": 2
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 109323,
+        "rep_votes": 264445,
+        "other_votes": 0,
+        "total_votes": 373768,
+        "dem_candidate": "Kevin A Jones",
+        "rep_candidate": "Julie A. Ellsworth",
+        "margin": 155122,
+        "margin_pct": 41.5022,
+        "winner": "REP",
+        "color": "#a50f15"
+      },
+      "2": {
+        "dem_votes": 132121,
+        "rep_votes": 192526,
+        "other_votes": 0,
+        "total_votes": 324647,
+        "dem_candidate": "Kevin A Jones",
+        "rep_candidate": "Julie A. Ellsworth",
+        "margin": 60405,
+        "margin_pct": 18.6064,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      }
+    }
+  }
+}
