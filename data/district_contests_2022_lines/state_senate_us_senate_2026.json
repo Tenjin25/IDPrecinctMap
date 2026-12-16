@@ -24,7 +24,37 @@
         "margin": 16886,
         "margin_pct": 64.9237,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 16886
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 7015
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1541
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 567
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 16886,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 7015,
+        "winner_margin_votes": 9871,
+        "winner_margin_pct": 37.9522
       },
       "10": {
         "dem_votes": 0,
@@ -36,7 +66,37 @@
         "margin": 19425,
         "margin_pct": 69.9975,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 19425
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 6290
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1418
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 618
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 19425,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 6290,
+        "winner_margin_votes": 13135,
+        "winner_margin_pct": 47.3316
       },
       "11": {
         "dem_votes": 0,
@@ -48,7 +108,37 @@
         "margin": 6489,
         "margin_pct": 50.1042,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 6489
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 4694
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1327
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 441
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 6489,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 4694,
+        "winner_margin_votes": 1795,
+        "winner_margin_pct": 13.8599
       },
       "12": {
         "dem_votes": 0,
@@ -60,7 +150,37 @@
         "margin": 9998,
         "margin_pct": 56.9849,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 9998
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 5435
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1640
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 472
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 9998,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 5435,
+        "winner_margin_votes": 4563,
+        "winner_margin_pct": 26.0074
       },
       "13": {
         "dem_votes": 0,
@@ -72,7 +192,37 @@
         "margin": 9310,
         "margin_pct": 56.0202,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 9310
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 5244
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1510
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 555
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 9310,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 5244,
+        "winner_margin_votes": 4066,
+        "winner_margin_pct": 24.466
       },
       "14": {
         "dem_votes": 0,
@@ -84,7 +234,37 @@
         "margin": 19253,
         "margin_pct": 67.0346,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 19253
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 7481
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1365
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 622
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 19253,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 7481,
+        "winner_margin_votes": 11772,
+        "winner_margin_pct": 40.9874
       },
       "15": {
         "dem_votes": 0,
@@ -95,8 +275,38 @@
         "rep_candidate": "Jim Risch",
         "margin": 8586,
         "margin_pct": 40.8468,
-        "winner": "REP",
-        "color": "#a50f15"
+        "winner": "OTHER",
+        "color": "#7c3aed",
+        "candidate_results": [
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 10174
+          },
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 8586
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1589
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 671
+          }
+        ],
+        "winner_candidate": "Todd Achilles",
+        "winner_party": "IND",
+        "winner_votes": 10174,
+        "runner_up_candidate": "Jim Risch",
+        "runner_up_party": "REP",
+        "runner_up_votes": 8586,
+        "winner_margin_votes": 1588,
+        "winner_margin_pct": 7.5547
       },
       "16": {
         "dem_votes": 0,
@@ -107,8 +317,38 @@
         "rep_candidate": "Jim Risch",
         "margin": 6069,
         "margin_pct": 28.6031,
-        "winner": "REP",
-        "color": "#de2d26"
+        "winner": "OTHER",
+        "color": "#7c3aed",
+        "candidate_results": [
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 13121
+          },
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 6069
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1372
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 656
+          }
+        ],
+        "winner_candidate": "Todd Achilles",
+        "winner_party": "IND",
+        "winner_votes": 13121,
+        "runner_up_candidate": "Jim Risch",
+        "runner_up_party": "REP",
+        "runner_up_votes": 6069,
+        "winner_margin_votes": 7052,
+        "winner_margin_pct": 33.2359
       },
       "17": {
         "dem_votes": 0,
@@ -119,8 +359,38 @@
         "rep_candidate": "Jim Risch",
         "margin": 6149,
         "margin_pct": 30.0567,
-        "winner": "REP",
-        "color": "#a50f15"
+        "winner": "OTHER",
+        "color": "#7c3aed",
+        "candidate_results": [
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 12045
+          },
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 6149
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1575
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 689
+          }
+        ],
+        "winner_candidate": "Todd Achilles",
+        "winner_party": "IND",
+        "winner_votes": 12045,
+        "runner_up_candidate": "Jim Risch",
+        "runner_up_party": "REP",
+        "runner_up_votes": 6149,
+        "winner_margin_votes": 5896,
+        "winner_margin_pct": 28.82
       },
       "18": {
         "dem_votes": 0,
@@ -131,8 +401,38 @@
         "rep_candidate": "Jim Risch",
         "margin": 6076,
         "margin_pct": 28.37,
-        "winner": "REP",
-        "color": "#de2d26"
+        "winner": "OTHER",
+        "color": "#7c3aed",
+        "candidate_results": [
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 13382
+          },
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 6076
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1439
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 520
+          }
+        ],
+        "winner_candidate": "Todd Achilles",
+        "winner_party": "IND",
+        "winner_votes": 13382,
+        "runner_up_candidate": "Jim Risch",
+        "runner_up_party": "REP",
+        "runner_up_votes": 6076,
+        "winner_margin_votes": 7306,
+        "winner_margin_pct": 34.1131
       },
       "19": {
         "dem_votes": 0,
@@ -143,8 +443,38 @@
         "rep_candidate": "Jim Risch",
         "margin": 7904,
         "margin_pct": 26.2626,
-        "winner": "REP",
-        "color": "#de2d26"
+        "winner": "OTHER",
+        "color": "#7c3aed",
+        "candidate_results": [
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 20078
+          },
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 7904
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1394
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 720
+          }
+        ],
+        "winner_candidate": "Todd Achilles",
+        "winner_party": "IND",
+        "winner_votes": 20078,
+        "runner_up_candidate": "Jim Risch",
+        "runner_up_party": "REP",
+        "runner_up_votes": 7904,
+        "winner_margin_votes": 12174,
+        "winner_margin_pct": 40.4506
       },
       "2": {
         "dem_votes": 0,
@@ -156,7 +486,37 @@
         "margin": 16942,
         "margin_pct": 74.4802,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 16942
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 3806
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1446
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 553
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 16942,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 3806,
+        "winner_margin_votes": 13136,
+        "winner_margin_pct": 57.7483
       },
       "20": {
         "dem_votes": 0,
@@ -168,7 +528,37 @@
         "margin": 13006,
         "margin_pct": 55.3942,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 13006
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 8284
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1563
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 626
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 13006,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 8284,
+        "winner_margin_votes": 4722,
+        "winner_margin_pct": 20.1116
       },
       "21": {
         "dem_votes": 0,
@@ -180,7 +570,37 @@
         "margin": 11172,
         "margin_pct": 52.5964,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 11172
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 7830
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1626
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 613
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 11172,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 7830,
+        "winner_margin_votes": 3342,
+        "winner_margin_pct": 15.7337
       },
       "22": {
         "dem_votes": 0,
@@ -192,7 +612,37 @@
         "margin": 13219,
         "margin_pct": 51.4178,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 13219
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 9777
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1896
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 817
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 13219,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 9777,
+        "winner_margin_votes": 3442,
+        "winner_margin_pct": 13.3883
       },
       "23": {
         "dem_votes": 0,
@@ -204,7 +654,37 @@
         "margin": 13602,
         "margin_pct": 66.6471,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 13602
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 4942
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1319
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 546
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 13602,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 4942,
+        "winner_margin_votes": 8660,
+        "winner_margin_pct": 42.4323
       },
       "24": {
         "dem_votes": 0,
@@ -216,7 +696,37 @@
         "margin": 12206,
         "margin_pct": 67.8413,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 12206
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 4229
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1113
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 444
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 12206,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 4229,
+        "winner_margin_votes": 7977,
+        "winner_margin_pct": 44.3364
       },
       "25": {
         "dem_votes": 0,
@@ -228,7 +738,37 @@
         "margin": 7883,
         "margin_pct": 53.9895,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 7883
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 4922
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1304
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 492
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 7883,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 4922,
+        "winner_margin_votes": 2961,
+        "winner_margin_pct": 20.2794
       },
       "26": {
         "dem_votes": 0,
@@ -239,8 +779,38 @@
         "rep_candidate": "Jim Risch",
         "margin": 7565,
         "margin_pct": 39.9482,
-        "winner": "REP",
-        "color": "#a50f15"
+        "winner": "OTHER",
+        "color": "#7c3aed",
+        "candidate_results": [
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 9597
+          },
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 7565
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1191
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 584
+          }
+        ],
+        "winner_candidate": "Todd Achilles",
+        "winner_party": "IND",
+        "winner_votes": 9597,
+        "runner_up_candidate": "Jim Risch",
+        "runner_up_party": "REP",
+        "runner_up_votes": 7565,
+        "winner_margin_votes": 2032,
+        "winner_margin_pct": 10.7303
       },
       "27": {
         "dem_votes": 0,
@@ -252,7 +822,37 @@
         "margin": 10205,
         "margin_pct": 71.2739,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 10205
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 2541
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1113
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 459
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 10205,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 2541,
+        "winner_margin_votes": 7664,
+        "winner_margin_pct": 53.527
       },
       "28": {
         "dem_votes": 0,
@@ -264,7 +864,37 @@
         "margin": 11558,
         "margin_pct": 61.5606,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 11558
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 5077
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1509
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 631
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 11558,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 5077,
+        "winner_margin_votes": 6481,
+        "winner_margin_pct": 34.5193
       },
       "29": {
         "dem_votes": 0,
@@ -275,8 +905,38 @@
         "rep_candidate": "Jim Risch",
         "margin": 7381,
         "margin_pct": 40.8286,
-        "winner": "REP",
-        "color": "#a50f15"
+        "winner": "OTHER",
+        "color": "#7c3aed",
+        "candidate_results": [
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 7738
+          },
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 7381
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 2045
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 914
+          }
+        ],
+        "winner_candidate": "Todd Achilles",
+        "winner_party": "IND",
+        "winner_votes": 7738,
+        "runner_up_candidate": "Jim Risch",
+        "runner_up_party": "REP",
+        "runner_up_votes": 7381,
+        "winner_margin_votes": 357,
+        "winner_margin_pct": 1.9748
       },
       "3": {
         "dem_votes": 0,
@@ -288,7 +948,37 @@
         "margin": 18774,
         "margin_pct": 72.9229,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 18774
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 4975
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1415
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 581
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 18774,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 4975,
+        "winner_margin_votes": 13799,
+        "winner_margin_pct": 53.5988
       },
       "30": {
         "dem_votes": 0,
@@ -300,7 +990,37 @@
         "margin": 11003,
         "margin_pct": 66.9812,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 11003
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 3777
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1193
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 454
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 11003,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 3777,
+        "winner_margin_votes": 7226,
+        "winner_margin_pct": 43.9886
       },
       "31": {
         "dem_votes": 0,
@@ -312,7 +1032,37 @@
         "margin": 14923,
         "margin_pct": 72.9267,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 14923
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 3795
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1199
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 546
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 14923,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 3795,
+        "winner_margin_votes": 11128,
+        "winner_margin_pct": 54.3811
       },
       "32": {
         "dem_votes": 0,
@@ -324,7 +1074,37 @@
         "margin": 11007,
         "margin_pct": 60.6046,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 11007
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 5336
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1209
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 610
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 11007,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 5336,
+        "winner_margin_votes": 5671,
+        "winner_margin_pct": 31.2245
       },
       "33": {
         "dem_votes": 0,
@@ -336,7 +1116,37 @@
         "margin": 7567,
         "margin_pct": 48.2559,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 7567
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 5978
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1489
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 647
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 7567,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 5978,
+        "winner_margin_votes": 1589,
+        "winner_margin_pct": 10.1333
       },
       "34": {
         "dem_votes": 0,
@@ -348,7 +1158,37 @@
         "margin": 7957,
         "margin_pct": 69.3844,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 7957
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 2291
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 823
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 397
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 7957,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 2291,
+        "winner_margin_votes": 5666,
+        "winner_margin_pct": 49.407
       },
       "35": {
         "dem_votes": 0,
@@ -360,7 +1200,37 @@
         "margin": 13707,
         "margin_pct": 62.4949,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 13707
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 6079
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1483
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 664
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 13707,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 6079,
+        "winner_margin_votes": 7628,
+        "winner_margin_pct": 34.7786
       },
       "4": {
         "dem_votes": 0,
@@ -372,7 +1242,37 @@
         "margin": 10796,
         "margin_pct": 56.376,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 10796
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 6125
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1568
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 661
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 10796,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 6125,
+        "winner_margin_votes": 4671,
+        "winner_margin_pct": 24.3916
       },
       "5": {
         "dem_votes": 0,
@@ -384,7 +1284,37 @@
         "margin": 15063,
         "margin_pct": 70.4636,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 15063
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 4166
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1522
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 626
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 15063,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 4166,
+        "winner_margin_votes": 10897,
+        "winner_margin_pct": 50.9753
       },
       "6": {
         "dem_votes": 0,
@@ -396,7 +1326,37 @@
         "margin": 12244,
         "margin_pct": 52.3293,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 12244
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 8044
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 2267
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 843
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 12244,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 8044,
+        "winner_margin_votes": 4200,
+        "winner_margin_pct": 17.9503
       },
       "7": {
         "dem_votes": 0,
@@ -408,7 +1368,37 @@
         "margin": 13610,
         "margin_pct": 66.4129,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 13610
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 5030
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1304
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 549
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 13610,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 5030,
+        "winner_margin_votes": 8580,
+        "winner_margin_pct": 41.868
       },
       "8": {
         "dem_votes": 0,
@@ -420,7 +1410,37 @@
         "margin": 11595,
         "margin_pct": 59.1491,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 11595
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 6353
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1166
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 489
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 11595,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 6353,
+        "winner_margin_votes": 5242,
+        "winner_margin_pct": 26.7408
       },
       "9": {
         "dem_votes": 0,
@@ -432,7 +1452,37 @@
         "margin": 13853,
         "margin_pct": 71.8144,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 13853
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 3771
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 1201
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 465
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 13853,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 3771,
+        "winner_margin_votes": 10082,
+        "winner_margin_pct": 52.2654
       }
     }
   }

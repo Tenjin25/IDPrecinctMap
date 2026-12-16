@@ -278,7 +278,31 @@ def summarize_votes(group: pd.DataFrame) -> dict[str, object]:
     total_votes = dem_votes + rep_votes + other_votes
     margin = rep_votes - dem_votes
     margin_pct = ((rep_votes - dem_votes) / total_votes * 100.0) if total_votes else 0.0
-    winner = "REP" if margin > 0 else ("DEM" if margin < 0 else "TIE")
+    candidates = group[
+        group["party_norm"].isin(("DEM", "REP", "OTHER"))
+        & ~group["candidate"].isin(("", "Overvotes", "Undervotes"))
+    ].copy()
+    candidates["party"] = candidates["party"].fillna("").astype(str).str.strip().str.upper()
+    candidate_results = [
+        {"candidate": str(name), "party": str(party), "votes": int(votes)}
+        for (name, party), votes in candidates.groupby(["candidate", "party"], sort=False)["votes"].sum().items()
+    ]
+    candidate_results.sort(key=lambda row: (-row["votes"], row["candidate"], row["party"]))
+    first = candidate_results[0] if candidate_results else None
+    second = candidate_results[1] if len(candidate_results) > 1 else None
+    tied = bool(first and second and first["votes"] == second["votes"])
+    winner = (
+        "TIE" if not first or tied else
+        first["party"] if first["party"] in {"DEM", "REP"} else "OTHER"
+    )
+    runner_up_votes = second["votes"] if second else 0
+    winner_margin_votes = first["votes"] - runner_up_votes if first and not tied else 0
+    winner_margin_pct = round(winner_margin_votes / total_votes * 100, 4) if total_votes else 0.0
+    color = (
+        "#7c3aed" if winner == "OTHER" else
+        pick_color(winner_margin_pct if winner == "REP" else -winner_margin_pct)
+        if winner in {"REP", "DEM"} else "#9ca3af"
+    )
 
     return {
         "dem_votes": dem_votes,
@@ -290,7 +314,16 @@ def summarize_votes(group: pd.DataFrame) -> dict[str, object]:
         "margin": margin,
         "margin_pct": round(margin_pct, 4),
         "winner": winner,
-        "color": pick_color(margin_pct),
+        "color": color,
+        "candidate_results": candidate_results,
+        "winner_candidate": first["candidate"] if first and not tied else "",
+        "winner_party": first["party"] if first and not tied else "",
+        "winner_votes": first["votes"] if first and not tied else 0,
+        "runner_up_candidate": second["candidate"] if second else "",
+        "runner_up_party": second["party"] if second else "",
+        "runner_up_votes": runner_up_votes,
+        "winner_margin_votes": winner_margin_votes,
+        "winner_margin_pct": winner_margin_pct,
     }
 
 

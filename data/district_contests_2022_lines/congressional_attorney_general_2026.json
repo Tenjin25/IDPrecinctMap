@@ -24,7 +24,27 @@
         "margin": 119953,
         "margin_pct": 31.6951,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Raul R. Labrador",
+            "party": "REP",
+            "votes": 249206
+          },
+          {
+            "candidate": "Lori Hickman",
+            "party": "DEM",
+            "votes": 129253
+          }
+        ],
+        "winner_candidate": "Raul R. Labrador",
+        "winner_party": "REP",
+        "winner_votes": 249206,
+        "runner_up_candidate": "Lori Hickman",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 129253,
+        "winner_margin_votes": 119953,
+        "winner_margin_pct": 31.6951
       },
       "2": {
         "dem_votes": 155290,
@@ -36,7 +56,27 @@
         "margin": 18683,
         "margin_pct": 5.6742,
         "winner": "REP",
-        "color": "#fcae91"
+        "color": "#fcae91",
+        "candidate_results": [
+          {
+            "candidate": "Raul R. Labrador",
+            "party": "REP",
+            "votes": 173973
+          },
+          {
+            "candidate": "Lori Hickman",
+            "party": "DEM",
+            "votes": 155290
+          }
+        ],
+        "winner_candidate": "Raul R. Labrador",
+        "winner_party": "REP",
+        "winner_votes": 173973,
+        "runner_up_candidate": "Lori Hickman",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 155290,
+        "winner_margin_votes": 18683,
+        "winner_margin_pct": 5.6742
       }
     }
   }

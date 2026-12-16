@@ -24,7 +24,32 @@
         "margin": 139077,
         "margin_pct": 37.2055,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Debbie Critchfield",
+            "party": "REP",
+            "votes": 249717
+          },
+          {
+            "candidate": "Becky Sundin Mitchell",
+            "party": "DEM",
+            "votes": 110640
+          },
+          {
+            "candidate": "Teresa Roundy",
+            "party": "CON",
+            "votes": 13451
+          }
+        ],
+        "winner_candidate": "Debbie Critchfield",
+        "winner_party": "REP",
+        "winner_votes": 249717,
+        "runner_up_candidate": "Becky Sundin Mitchell",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 110640,
+        "winner_margin_votes": 139077,
+        "winner_margin_pct": 37.2055
       },
       "2": {
         "dem_votes": 133751,
@@ -36,7 +61,32 @@
         "margin": 47393,
         "margin_pct": 14.5257,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Debbie Critchfield",
+            "party": "REP",
+            "votes": 181144
+          },
+          {
+            "candidate": "Becky Sundin Mitchell",
+            "party": "DEM",
+            "votes": 133751
+          },
+          {
+            "candidate": "Teresa Roundy",
+            "party": "CON",
+            "votes": 11376
+          }
+        ],
+        "winner_candidate": "Debbie Critchfield",
+        "winner_party": "REP",
+        "winner_votes": 181144,
+        "runner_up_candidate": "Becky Sundin Mitchell",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 133751,
+        "winner_margin_votes": 47393,
+        "winner_margin_pct": 14.5257
       }
     }
   }

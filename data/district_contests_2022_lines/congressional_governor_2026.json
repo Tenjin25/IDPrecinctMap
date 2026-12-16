@@ -24,7 +24,47 @@
         "margin": 136708,
         "margin_pct": 35.7934,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Brad Little",
+            "party": "REP",
+            "votes": 239254
+          },
+          {
+            "candidate": "Terri Pickens",
+            "party": "DEM",
+            "votes": 102546
+          },
+          {
+            "candidate": "John R. Stegner",
+            "party": "IND",
+            "votes": 27823
+          },
+          {
+            "candidate": "Paul Sand",
+            "party": "LIB",
+            "votes": 6422
+          },
+          {
+            "candidate": "Pro-Life",
+            "party": "CON",
+            "votes": 5818
+          },
+          {
+            "candidate": "Jacob Burnett (Write-in)",
+            "party": "IND",
+            "votes": 73
+          }
+        ],
+        "winner_candidate": "Brad Little",
+        "winner_party": "REP",
+        "winner_votes": 239254,
+        "runner_up_candidate": "Terri Pickens",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 102546,
+        "winner_margin_votes": 136708,
+        "winner_margin_pct": 35.7934
       },
       "2": {
         "dem_votes": 128939,
@@ -36,7 +76,47 @@
         "margin": 40354,
         "margin_pct": 12.0756,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Brad Little",
+            "party": "REP",
+            "votes": 169293
+          },
+          {
+            "candidate": "Terri Pickens",
+            "party": "DEM",
+            "votes": 128939
+          },
+          {
+            "candidate": "John R. Stegner",
+            "party": "IND",
+            "votes": 27037
+          },
+          {
+            "candidate": "Paul Sand",
+            "party": "LIB",
+            "votes": 5146
+          },
+          {
+            "candidate": "Pro-Life",
+            "party": "CON",
+            "votes": 3690
+          },
+          {
+            "candidate": "Jacob Burnett (Write-in)",
+            "party": "IND",
+            "votes": 72
+          }
+        ],
+        "winner_candidate": "Brad Little",
+        "winner_party": "REP",
+        "winner_votes": 169293,
+        "runner_up_candidate": "Terri Pickens",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 128939,
+        "winner_margin_votes": 40354,
+        "winner_margin_pct": 12.0756
       }
     }
   }

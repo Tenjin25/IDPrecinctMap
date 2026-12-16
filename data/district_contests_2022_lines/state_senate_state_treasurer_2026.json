@@ -24,7 +24,27 @@
         "margin": 11340,
         "margin_pct": 44.8257,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 18319
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6979
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 18319,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6979,
+        "winner_margin_votes": 11340,
+        "winner_margin_pct": 44.8257
       },
       "10": {
         "dem_votes": 6008,
@@ -36,7 +56,27 @@
         "margin": 15276,
         "margin_pct": 55.9724,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 21284
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6008
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 21284,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6008,
+        "winner_margin_votes": 15276,
+        "winner_margin_pct": 55.9724
       },
       "11": {
         "dem_votes": 5363,
@@ -48,7 +88,27 @@
         "margin": 2103,
         "margin_pct": 16.3925,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 7466
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 5363
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 7466,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5363,
+        "winner_margin_votes": 2103,
+        "winner_margin_pct": 16.3925
       },
       "12": {
         "dem_votes": 6018,
@@ -60,7 +120,27 @@
         "margin": 5278,
         "margin_pct": 30.484,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 11296
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6018
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 11296,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6018,
+        "winner_margin_votes": 5278,
+        "winner_margin_pct": 30.484
       },
       "13": {
         "dem_votes": 5730,
@@ -72,7 +152,27 @@
         "margin": 4919,
         "margin_pct": 30.0324,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 10649
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 5730
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 10649,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5730,
+        "winner_margin_votes": 4919,
+        "winner_margin_pct": 30.0324
       },
       "14": {
         "dem_votes": 6695,
@@ -84,7 +184,27 @@
         "margin": 14770,
         "margin_pct": 52.4503,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 21465
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6695
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 21465,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6695,
+        "winner_margin_votes": 14770,
+        "winner_margin_pct": 52.4503
       },
       "15": {
         "dem_votes": 10163,
@@ -96,7 +216,27 @@
         "margin": 225,
         "margin_pct": 1.0948,
         "winner": "REP",
-        "color": "#cbd5e1"
+        "color": "#cbd5e1",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 10388
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 10163
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 10388,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 10163,
+        "winner_margin_votes": 225,
+        "winner_margin_pct": 1.0948
       },
       "16": {
         "dem_votes": 12388,
@@ -108,7 +248,27 @@
         "margin": -4223,
         "margin_pct": -20.5469,
         "winner": "DEM",
-        "color": "#08519c"
+        "color": "#08519c",
+        "candidate_results": [
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 12388
+          },
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 8165
+          }
+        ],
+        "winner_candidate": "Kevin A Jones",
+        "winner_party": "DEM",
+        "winner_votes": 12388,
+        "runner_up_candidate": "Julie A. Ellsworth",
+        "runner_up_party": "REP",
+        "runner_up_votes": 8165,
+        "winner_margin_votes": 4223,
+        "winner_margin_pct": 20.5469
       },
       "17": {
         "dem_votes": 11756,
@@ -120,7 +280,27 @@
         "margin": -3655,
         "margin_pct": -18.4066,
         "winner": "DEM",
-        "color": "#2171b5"
+        "color": "#2171b5",
+        "candidate_results": [
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 11756
+          },
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 8101
+          }
+        ],
+        "winner_candidate": "Kevin A Jones",
+        "winner_party": "DEM",
+        "winner_votes": 11756,
+        "runner_up_candidate": "Julie A. Ellsworth",
+        "runner_up_party": "REP",
+        "runner_up_votes": 8101,
+        "winner_margin_votes": 3655,
+        "winner_margin_pct": 18.4066
       },
       "18": {
         "dem_votes": 12132,
@@ -132,7 +312,27 @@
         "margin": -3598,
         "margin_pct": -17.4102,
         "winner": "DEM",
-        "color": "#2171b5"
+        "color": "#2171b5",
+        "candidate_results": [
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 12132
+          },
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 8534
+          }
+        ],
+        "winner_candidate": "Kevin A Jones",
+        "winner_party": "DEM",
+        "winner_votes": 12132,
+        "runner_up_candidate": "Julie A. Ellsworth",
+        "runner_up_party": "REP",
+        "runner_up_votes": 8534,
+        "winner_margin_votes": 3598,
+        "winner_margin_pct": 17.4102
       },
       "19": {
         "dem_votes": 18100,
@@ -144,7 +344,27 @@
         "margin": -7152,
         "margin_pct": -24.6213,
         "winner": "DEM",
-        "color": "#08519c"
+        "color": "#08519c",
+        "candidate_results": [
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 18100
+          },
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 10948
+          }
+        ],
+        "winner_candidate": "Kevin A Jones",
+        "winner_party": "DEM",
+        "winner_votes": 18100,
+        "runner_up_candidate": "Julie A. Ellsworth",
+        "runner_up_party": "REP",
+        "runner_up_votes": 10948,
+        "winner_margin_votes": 7152,
+        "winner_margin_pct": 24.6213
       },
       "2": {
         "dem_votes": 4495,
@@ -156,7 +376,27 @@
         "margin": 13446,
         "margin_pct": 59.9305,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 17941
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 4495
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 17941,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 4495,
+        "winner_margin_votes": 13446,
+        "winner_margin_pct": 59.9305
       },
       "20": {
         "dem_votes": 7942,
@@ -168,7 +408,27 @@
         "margin": 7063,
         "margin_pct": 30.7796,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 15005
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 7942
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 15005,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 7942,
+        "winner_margin_votes": 7063,
+        "winner_margin_pct": 30.7796
       },
       "21": {
         "dem_votes": 7736,
@@ -180,7 +440,27 @@
         "margin": 5286,
         "margin_pct": 25.4649,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 13022
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 7736
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 13022,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 7736,
+        "winner_margin_votes": 5286,
+        "winner_margin_pct": 25.4649
       },
       "22": {
         "dem_votes": 9388,
@@ -192,7 +472,27 @@
         "margin": 6283,
         "margin_pct": 25.0728,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 15671
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 9388
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 15671,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 9388,
+        "winner_margin_votes": 6283,
+        "winner_margin_pct": 25.0728
       },
       "23": {
         "dem_votes": 4896,
@@ -204,7 +504,27 @@
         "margin": 10320,
         "margin_pct": 51.3126,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 15216
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 4896
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 15216,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 4896,
+        "winner_margin_votes": 10320,
+        "winner_margin_pct": 51.3126
       },
       "24": {
         "dem_votes": 4003,
@@ -216,7 +536,27 @@
         "margin": 9505,
         "margin_pct": 54.2802,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 13508
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 4003
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 13508,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 4003,
+        "winner_margin_votes": 9505,
+        "winner_margin_pct": 54.2802
       },
       "25": {
         "dem_votes": 5125,
@@ -228,7 +568,27 @@
         "margin": 3944,
         "margin_pct": 27.7864,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 9069
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 5125
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 9069,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5125,
+        "winner_margin_votes": 3944,
+        "winner_margin_pct": 27.7864
       },
       "26": {
         "dem_votes": 9850,
@@ -240,7 +600,27 @@
         "margin": -922,
         "margin_pct": -4.91,
         "winner": "DEM",
-        "color": "#cbd5e1"
+        "color": "#cbd5e1",
+        "candidate_results": [
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 9850
+          },
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 8928
+          }
+        ],
+        "winner_candidate": "Kevin A Jones",
+        "winner_party": "DEM",
+        "winner_votes": 9850,
+        "runner_up_candidate": "Julie A. Ellsworth",
+        "runner_up_party": "REP",
+        "runner_up_votes": 8928,
+        "winner_margin_votes": 922,
+        "winner_margin_pct": 4.91
       },
       "27": {
         "dem_votes": 3141,
@@ -252,7 +632,27 @@
         "margin": 7975,
         "margin_pct": 55.9374,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 11116
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 3141
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 11116,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 3141,
+        "winner_margin_votes": 7975,
+        "winner_margin_pct": 55.9374
       },
       "28": {
         "dem_votes": 5505,
@@ -264,7 +664,27 @@
         "margin": 7483,
         "margin_pct": 40.464,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 12988
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 5505
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 12988,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5505,
+        "winner_margin_votes": 7483,
+        "winner_margin_pct": 40.464
       },
       "29": {
         "dem_votes": 9128,
@@ -276,7 +696,27 @@
         "margin": -468,
         "margin_pct": -2.631,
         "winner": "DEM",
-        "color": "#cbd5e1"
+        "color": "#cbd5e1",
+        "candidate_results": [
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 9128
+          },
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 8660
+          }
+        ],
+        "winner_candidate": "Kevin A Jones",
+        "winner_party": "DEM",
+        "winner_votes": 9128,
+        "runner_up_candidate": "Julie A. Ellsworth",
+        "runner_up_party": "REP",
+        "runner_up_votes": 8660,
+        "winner_margin_votes": 468,
+        "winner_margin_pct": 2.631
       },
       "3": {
         "dem_votes": 5130,
@@ -288,7 +728,27 @@
         "margin": 14921,
         "margin_pct": 59.255,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 20051
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 5130
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 20051,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5130,
+        "winner_margin_votes": 14921,
+        "winner_margin_pct": 59.255
       },
       "30": {
         "dem_votes": 3885,
@@ -300,7 +760,27 @@
         "margin": 8396,
         "margin_pct": 51.9362,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 12281
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 3885
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 12281,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 3885,
+        "winner_margin_votes": 8396,
+        "winner_margin_pct": 51.9362
       },
       "31": {
         "dem_votes": 3673,
@@ -312,7 +792,27 @@
         "margin": 12918,
         "margin_pct": 63.7485,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 16591
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 3673
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 16591,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 3673,
+        "winner_margin_votes": 12918,
+        "winner_margin_pct": 63.7485
       },
       "32": {
         "dem_votes": 5081,
@@ -324,7 +824,27 @@
         "margin": 7279,
         "margin_pct": 41.735,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 12360
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 5081
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 12360,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5081,
+        "winner_margin_votes": 7279,
+        "winner_margin_pct": 41.735
       },
       "33": {
         "dem_votes": 6347,
@@ -336,7 +856,27 @@
         "margin": 2327,
         "margin_pct": 15.4916,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 8674
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6347
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 8674,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6347,
+        "winner_margin_votes": 2327,
+        "winner_margin_pct": 15.4916
       },
       "34": {
         "dem_votes": 2126,
@@ -348,7 +888,27 @@
         "margin": 6960,
         "margin_pct": 62.0763,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 9086
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 2126
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 9086,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 2126,
+        "winner_margin_votes": 6960,
+        "winner_margin_pct": 62.0763
       },
       "35": {
         "dem_votes": 6405,
@@ -360,7 +920,27 @@
         "margin": 8601,
         "margin_pct": 40.1709,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 15006
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6405
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 15006,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6405,
+        "winner_margin_votes": 8601,
+        "winner_margin_pct": 40.1709
       },
       "4": {
         "dem_votes": 6636,
@@ -372,7 +952,27 @@
         "margin": 5396,
         "margin_pct": 28.9051,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 12032
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6636
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 12032,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6636,
+        "winner_margin_votes": 5396,
+        "winner_margin_pct": 28.9051
       },
       "5": {
         "dem_votes": 4759,
@@ -384,7 +984,27 @@
         "margin": 11482,
         "margin_pct": 54.6762,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 16241
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 4759
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 16241,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 4759,
+        "winner_margin_votes": 11482,
+        "winner_margin_pct": 54.6762
       },
       "6": {
         "dem_votes": 9548,
@@ -396,7 +1016,27 @@
         "margin": 4114,
         "margin_pct": 17.7251,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 13662
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 9548
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 13662,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 9548,
+        "winner_margin_votes": 4114,
+        "winner_margin_pct": 17.7251
       },
       "7": {
         "dem_votes": 5367,
@@ -408,7 +1048,27 @@
         "margin": 9456,
         "margin_pct": 46.8351,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 14823
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 5367
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 14823,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5367,
+        "winner_margin_votes": 9456,
+        "winner_margin_pct": 46.8351
       },
       "8": {
         "dem_votes": 6021,
@@ -420,7 +1080,27 @@
         "margin": 7246,
         "margin_pct": 37.5674,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 13267
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 6021
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 13267,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6021,
+        "winner_margin_votes": 7246,
+        "winner_margin_pct": 37.5674
       },
       "9": {
         "dem_votes": 3925,
@@ -432,7 +1112,27 @@
         "margin": 11233,
         "margin_pct": 58.8639,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie A. Ellsworth",
+            "party": "REP",
+            "votes": 15158
+          },
+          {
+            "candidate": "Kevin A Jones",
+            "party": "DEM",
+            "votes": 3925
+          }
+        ],
+        "winner_candidate": "Julie A. Ellsworth",
+        "winner_party": "REP",
+        "winner_votes": 15158,
+        "runner_up_candidate": "Kevin A Jones",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 3925,
+        "winner_margin_votes": 11233,
+        "winner_margin_pct": 58.8639
       }
     }
   }

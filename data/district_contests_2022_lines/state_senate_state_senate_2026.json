@@ -19,7 +19,27 @@
         "margin": 14838,
         "margin_pct": 57.2719,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Scott Herndon",
+            "party": "REP",
+            "votes": 14838
+          },
+          {
+            "candidate": "Steve Johnson",
+            "party": "IND",
+            "votes": 11070
+          }
+        ],
+        "winner_candidate": "Scott Herndon",
+        "winner_party": "REP",
+        "winner_votes": 14838,
+        "runner_up_candidate": "Steve Johnson",
+        "runner_up_party": "IND",
+        "runner_up_votes": 11070,
+        "winner_margin_votes": 3768,
+        "winner_margin_pct": 14.5438
       },
       "10": {
         "dem_votes": 6694,
@@ -31,7 +51,27 @@
         "margin": 14008,
         "margin_pct": 51.1316,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Tammy Nichols",
+            "party": "REP",
+            "votes": 20702
+          },
+          {
+            "candidate": "Nancy M Parker",
+            "party": "DEM",
+            "votes": 6694
+          }
+        ],
+        "winner_candidate": "Tammy Nichols",
+        "winner_party": "REP",
+        "winner_votes": 20702,
+        "runner_up_candidate": "Nancy M Parker",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6694,
+        "winner_margin_votes": 14008,
+        "winner_margin_pct": 51.1316
       },
       "11": {
         "dem_votes": 5385,
@@ -43,7 +83,32 @@
         "margin": 1693,
         "margin_pct": 13.1649,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Camille Blaylock",
+            "party": "REP",
+            "votes": 7078
+          },
+          {
+            "candidate": "Susan Counsil",
+            "party": "DEM",
+            "votes": 5385
+          },
+          {
+            "candidate": "Esther Ma",
+            "party": "CON",
+            "votes": 397
+          }
+        ],
+        "winner_candidate": "Camille Blaylock",
+        "winner_party": "REP",
+        "winner_votes": 7078,
+        "runner_up_candidate": "Susan Counsil",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5385,
+        "winner_margin_votes": 1693,
+        "winner_margin_pct": 13.1649
       },
       "12": {
         "dem_votes": 6341,
@@ -55,7 +120,27 @@
         "margin": 4639,
         "margin_pct": 26.7825,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Ben Adams",
+            "party": "REP",
+            "votes": 10980
+          },
+          {
+            "candidate": "Krystal Flippence",
+            "party": "DEM",
+            "votes": 6341
+          }
+        ],
+        "winner_candidate": "Ben Adams",
+        "winner_party": "REP",
+        "winner_votes": 10980,
+        "runner_up_candidate": "Krystal Flippence",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6341,
+        "winner_margin_votes": 4639,
+        "winner_margin_pct": 26.7825
       },
       "13": {
         "dem_votes": 6322,
@@ -67,7 +152,27 @@
         "margin": 3766,
         "margin_pct": 22.9494,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Brian Lenney",
+            "party": "REP",
+            "votes": 10088
+          },
+          {
+            "candidate": "Letishia Silva",
+            "party": "DEM",
+            "votes": 6322
+          }
+        ],
+        "winner_candidate": "Brian Lenney",
+        "winner_party": "REP",
+        "winner_votes": 10088,
+        "runner_up_candidate": "Letishia Silva",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6322,
+        "winner_margin_votes": 3766,
+        "winner_margin_pct": 22.9494
       },
       "14": {
         "dem_votes": 0,
@@ -79,7 +184,27 @@
         "margin": 21596,
         "margin_pct": 82.1109,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "C. Scott Grow",
+            "party": "REP",
+            "votes": 21596
+          },
+          {
+            "candidate": "Kirsten Faith Richardson",
+            "party": "CON",
+            "votes": 4705
+          }
+        ],
+        "winner_candidate": "C. Scott Grow",
+        "winner_party": "REP",
+        "winner_votes": 21596,
+        "runner_up_candidate": "Kirsten Faith Richardson",
+        "runner_up_party": "CON",
+        "runner_up_votes": 4705,
+        "winner_margin_votes": 16891,
+        "winner_margin_pct": 64.2219
       },
       "15": {
         "dem_votes": 11365,
@@ -91,7 +216,27 @@
         "margin": -1886,
         "margin_pct": -9.0482,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#6baed6",
+        "candidate_results": [
+          {
+            "candidate": "Nancy Gregory",
+            "party": "DEM",
+            "votes": 11365
+          },
+          {
+            "candidate": "Desi Burbank",
+            "party": "REP",
+            "votes": 9479
+          }
+        ],
+        "winner_candidate": "Nancy Gregory",
+        "winner_party": "DEM",
+        "winner_votes": 11365,
+        "runner_up_candidate": "Desi Burbank",
+        "runner_up_party": "REP",
+        "runner_up_votes": 9479,
+        "winner_margin_votes": 1886,
+        "winner_margin_pct": 9.0482
       },
       "16": {
         "dem_votes": 13819,
@@ -103,7 +248,27 @@
         "margin": -6964,
         "margin_pct": -33.6848,
         "winner": "DEM",
-        "color": "#08306b"
+        "color": "#08306b",
+        "candidate_results": [
+          {
+            "candidate": "So\u00f1ia Galaviz",
+            "party": "DEM",
+            "votes": 13819
+          },
+          {
+            "candidate": "Geoffrey Surbeck",
+            "party": "REP",
+            "votes": 6855
+          }
+        ],
+        "winner_candidate": "So\u00f1ia Galaviz",
+        "winner_party": "DEM",
+        "winner_votes": 13819,
+        "runner_up_candidate": "Geoffrey Surbeck",
+        "runner_up_party": "REP",
+        "runner_up_votes": 6855,
+        "winner_margin_votes": 6964,
+        "winner_margin_pct": 33.6848
       },
       "17": {
         "dem_votes": 13213,
@@ -115,7 +280,27 @@
         "margin": -6510,
         "margin_pct": -32.6873,
         "winner": "DEM",
-        "color": "#08306b"
+        "color": "#08306b",
+        "candidate_results": [
+          {
+            "candidate": "Carrie Semmelroth",
+            "party": "DEM",
+            "votes": 13213
+          },
+          {
+            "candidate": "Benjamin Chafetz",
+            "party": "REP",
+            "votes": 6703
+          }
+        ],
+        "winner_candidate": "Carrie Semmelroth",
+        "winner_party": "DEM",
+        "winner_votes": 13213,
+        "runner_up_candidate": "Benjamin Chafetz",
+        "runner_up_party": "REP",
+        "runner_up_votes": 6703,
+        "winner_margin_votes": 6510,
+        "winner_margin_pct": 32.6873
       },
       "18": {
         "dem_votes": 15719,
@@ -127,7 +312,22 @@
         "margin": -15719,
         "margin_pct": -100.0,
         "winner": "DEM",
-        "color": "#08306b"
+        "color": "#08306b",
+        "candidate_results": [
+          {
+            "candidate": "Janie Ward-Engelking",
+            "party": "DEM",
+            "votes": 15719
+          }
+        ],
+        "winner_candidate": "Janie Ward-Engelking",
+        "winner_party": "DEM",
+        "winner_votes": 15719,
+        "runner_up_candidate": "",
+        "runner_up_party": "",
+        "runner_up_votes": 0,
+        "winner_margin_votes": 15719,
+        "winner_margin_pct": 100.0
       },
       "19": {
         "dem_votes": 20742,
@@ -139,7 +339,27 @@
         "margin": -12107,
         "margin_pct": -41.2125,
         "winner": "DEM",
-        "color": "#08306b"
+        "color": "#08306b",
+        "candidate_results": [
+          {
+            "candidate": "Melissa Wintrow",
+            "party": "DEM",
+            "votes": 20742
+          },
+          {
+            "candidate": "Melissa J. Christian",
+            "party": "REP",
+            "votes": 8635
+          }
+        ],
+        "winner_candidate": "Melissa Wintrow",
+        "winner_party": "DEM",
+        "winner_votes": 20742,
+        "runner_up_candidate": "Melissa J. Christian",
+        "runner_up_party": "REP",
+        "runner_up_votes": 8635,
+        "winner_margin_votes": 12107,
+        "winner_margin_pct": 41.2125
       },
       "2": {
         "dem_votes": 5176,
@@ -151,7 +371,27 @@
         "margin": 12273,
         "margin_pct": 54.2453,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Phil Hart",
+            "party": "REP",
+            "votes": 17449
+          },
+          {
+            "candidate": "Valerie Wade",
+            "party": "DEM",
+            "votes": 5176
+          }
+        ],
+        "winner_candidate": "Phil Hart",
+        "winner_party": "REP",
+        "winner_votes": 17449,
+        "runner_up_candidate": "Valerie Wade",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5176,
+        "winner_margin_votes": 12273,
+        "winner_margin_pct": 54.2453
       },
       "20": {
         "dem_votes": 9043,
@@ -163,7 +403,27 @@
         "margin": 4875,
         "margin_pct": 21.2317,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Josh Keyser",
+            "party": "REP",
+            "votes": 13918
+          },
+          {
+            "candidate": "Pamela Renee Wilson",
+            "party": "DEM",
+            "votes": 9043
+          }
+        ],
+        "winner_candidate": "Josh Keyser",
+        "winner_party": "REP",
+        "winner_votes": 13918,
+        "runner_up_candidate": "Pamela Renee Wilson",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 9043,
+        "winner_margin_votes": 4875,
+        "winner_margin_pct": 21.2317
       },
       "21": {
         "dem_votes": 0,
@@ -175,7 +435,22 @@
         "margin": 15399,
         "margin_pct": 100.0,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Treg A. Bernt",
+            "party": "REP",
+            "votes": 15399
+          }
+        ],
+        "winner_candidate": "Treg A. Bernt",
+        "winner_party": "REP",
+        "winner_votes": 15399,
+        "runner_up_candidate": "",
+        "runner_up_party": "",
+        "runner_up_votes": 0,
+        "winner_margin_votes": 15399,
+        "winner_margin_pct": 100.0
       },
       "22": {
         "dem_votes": 10459,
@@ -187,7 +462,27 @@
         "margin": 4191,
         "margin_pct": 16.6912,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Lori Den Hartog",
+            "party": "REP",
+            "votes": 14650
+          },
+          {
+            "candidate": "Karlie Easley",
+            "party": "DEM",
+            "votes": 10459
+          }
+        ],
+        "winner_candidate": "Lori Den Hartog",
+        "winner_party": "REP",
+        "winner_votes": 14650,
+        "runner_up_candidate": "Karlie Easley",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 10459,
+        "winner_margin_votes": 4191,
+        "winner_margin_pct": 16.6912
       },
       "23": {
         "dem_votes": 5247,
@@ -199,7 +494,27 @@
         "margin": 9566,
         "margin_pct": 47.6869,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Todd Lakey",
+            "party": "REP",
+            "votes": 14813
+          },
+          {
+            "candidate": "Paul Morgan",
+            "party": "DEM",
+            "votes": 5247
+          }
+        ],
+        "winner_candidate": "Todd Lakey",
+        "winner_party": "REP",
+        "winner_votes": 14813,
+        "runner_up_candidate": "Paul Morgan",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5247,
+        "winner_margin_votes": 9566,
+        "winner_margin_pct": 47.6869
       },
       "24": {
         "dem_votes": 4083,
@@ -211,7 +526,27 @@
         "margin": 9425,
         "margin_pct": 53.5785,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Brent D Reinke",
+            "party": "REP",
+            "votes": 13508
+          },
+          {
+            "candidate": "Mary Jo Durfee",
+            "party": "DEM",
+            "votes": 4083
+          }
+        ],
+        "winner_candidate": "Brent D Reinke",
+        "winner_party": "REP",
+        "winner_votes": 13508,
+        "runner_up_candidate": "Mary Jo Durfee",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 4083,
+        "winner_margin_votes": 9425,
+        "winner_margin_pct": 53.5785
       },
       "25": {
         "dem_votes": 5075,
@@ -223,7 +558,27 @@
         "margin": 4133,
         "margin_pct": 28.9365,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Casey Swensen",
+            "party": "REP",
+            "votes": 9208
+          },
+          {
+            "candidate": "W. Lane Startin",
+            "party": "DEM",
+            "votes": 5075
+          }
+        ],
+        "winner_candidate": "Casey Swensen",
+        "winner_party": "REP",
+        "winner_votes": 9208,
+        "runner_up_candidate": "W. Lane Startin",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5075,
+        "winner_margin_votes": 4133,
+        "winner_margin_pct": 28.9365
       },
       "26": {
         "dem_votes": 10719,
@@ -235,7 +590,32 @@
         "margin": -3389,
         "margin_pct": -17.8613,
         "winner": "DEM",
-        "color": "#2171b5"
+        "color": "#2171b5",
+        "candidate_results": [
+          {
+            "candidate": "Ron Taylor",
+            "party": "DEM",
+            "votes": 10719
+          },
+          {
+            "candidate": "Bryan Hyde",
+            "party": "REP",
+            "votes": 7330
+          },
+          {
+            "candidate": "Shaila Tate",
+            "party": "IND",
+            "votes": 925
+          }
+        ],
+        "winner_candidate": "Ron Taylor",
+        "winner_party": "DEM",
+        "winner_votes": 10719,
+        "runner_up_candidate": "Bryan Hyde",
+        "runner_up_party": "REP",
+        "runner_up_votes": 7330,
+        "winner_margin_votes": 3389,
+        "winner_margin_pct": 17.8613
       },
       "27": {
         "dem_votes": 3174,
@@ -247,7 +627,27 @@
         "margin": 7950,
         "margin_pct": 55.6022,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Kelly Arthur Anthon",
+            "party": "REP",
+            "votes": 11124
+          },
+          {
+            "candidate": "Margo Saunders",
+            "party": "DEM",
+            "votes": 3174
+          }
+        ],
+        "winner_candidate": "Kelly Arthur Anthon",
+        "winner_party": "REP",
+        "winner_votes": 11124,
+        "runner_up_candidate": "Margo Saunders",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 3174,
+        "winner_margin_votes": 7950,
+        "winner_margin_pct": 55.6022
       },
       "28": {
         "dem_votes": 5880,
@@ -259,7 +659,27 @@
         "margin": 6815,
         "margin_pct": 36.6891,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Guthrie",
+            "party": "REP",
+            "votes": 12695
+          },
+          {
+            "candidate": "Mandy Peace",
+            "party": "DEM",
+            "votes": 5880
+          }
+        ],
+        "winner_candidate": "Jim Guthrie",
+        "winner_party": "REP",
+        "winner_votes": 12695,
+        "runner_up_candidate": "Mandy Peace",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5880,
+        "winner_margin_votes": 6815,
+        "winner_margin_pct": 36.6891
       },
       "29": {
         "dem_votes": 10602,
@@ -271,7 +691,27 @@
         "margin": -3134,
         "margin_pct": -17.3437,
         "winner": "DEM",
-        "color": "#2171b5"
+        "color": "#2171b5",
+        "candidate_results": [
+          {
+            "candidate": "James D. Ruchti",
+            "party": "DEM",
+            "votes": 10602
+          },
+          {
+            "candidate": "John Crowder",
+            "party": "REP",
+            "votes": 7468
+          }
+        ],
+        "winner_candidate": "James D. Ruchti",
+        "winner_party": "DEM",
+        "winner_votes": 10602,
+        "runner_up_candidate": "John Crowder",
+        "runner_up_party": "REP",
+        "runner_up_votes": 7468,
+        "winner_margin_votes": 3134,
+        "winner_margin_pct": 17.3437
       },
       "3": {
         "dem_votes": 5720,
@@ -283,7 +723,27 @@
         "margin": 13654,
         "margin_pct": 54.4114,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Doug \"Doug O\" Okuniewicz",
+            "party": "REP",
+            "votes": 19374
+          },
+          {
+            "candidate": "Brian Seguin",
+            "party": "DEM",
+            "votes": 5720
+          }
+        ],
+        "winner_candidate": "Doug \"Doug O\" Okuniewicz",
+        "winner_party": "REP",
+        "winner_votes": 19374,
+        "runner_up_candidate": "Brian Seguin",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5720,
+        "winner_margin_votes": 13654,
+        "winner_margin_pct": 54.4114
       },
       "30": {
         "dem_votes": 3865,
@@ -295,7 +755,27 @@
         "margin": 8394,
         "margin_pct": 52.059,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Julie VanOrden",
+            "party": "REP",
+            "votes": 12259
+          },
+          {
+            "candidate": "Joni Lin Sorensen",
+            "party": "DEM",
+            "votes": 3865
+          }
+        ],
+        "winner_candidate": "Julie VanOrden",
+        "winner_party": "REP",
+        "winner_votes": 12259,
+        "runner_up_candidate": "Joni Lin Sorensen",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 3865,
+        "winner_margin_votes": 8394,
+        "winner_margin_pct": 52.059
       },
       "31": {
         "dem_votes": 3902,
@@ -307,7 +787,27 @@
         "margin": 12383,
         "margin_pct": 61.3415,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Van T. Burtenshaw",
+            "party": "REP",
+            "votes": 16285
+          },
+          {
+            "candidate": "Kevin Gerrard",
+            "party": "DEM",
+            "votes": 3902
+          }
+        ],
+        "winner_candidate": "Van T. Burtenshaw",
+        "winner_party": "REP",
+        "winner_votes": 16285,
+        "runner_up_candidate": "Kevin Gerrard",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 3902,
+        "winner_margin_votes": 12383,
+        "winner_margin_pct": 61.3415
       },
       "32": {
         "dem_votes": 4814,
@@ -319,7 +819,27 @@
         "margin": 7865,
         "margin_pct": 44.9608,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Kevin J Cook",
+            "party": "REP",
+            "votes": 12679
+          },
+          {
+            "candidate": "Konnor Whitfield",
+            "party": "DEM",
+            "votes": 4814
+          }
+        ],
+        "winner_candidate": "Kevin J Cook",
+        "winner_party": "REP",
+        "winner_votes": 12679,
+        "runner_up_candidate": "Konnor Whitfield",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 4814,
+        "winner_margin_votes": 7865,
+        "winner_margin_pct": 44.9608
       },
       "33": {
         "dem_votes": 6860,
@@ -331,7 +851,27 @@
         "margin": 1461,
         "margin_pct": 9.6239,
         "winner": "REP",
-        "color": "#fcae91"
+        "color": "#fcae91",
+        "candidate_results": [
+          {
+            "candidate": "Dave Lent",
+            "party": "REP",
+            "votes": 8321
+          },
+          {
+            "candidate": "Jan Brown",
+            "party": "DEM",
+            "votes": 6860
+          }
+        ],
+        "winner_candidate": "Dave Lent",
+        "winner_party": "REP",
+        "winner_votes": 8321,
+        "runner_up_candidate": "Jan Brown",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6860,
+        "winner_margin_votes": 1461,
+        "winner_margin_pct": 9.6239
       },
       "34": {
         "dem_votes": 2156,
@@ -343,7 +883,27 @@
         "margin": 6936,
         "margin_pct": 61.6643,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Doug Ricks",
+            "party": "REP",
+            "votes": 9092
+          },
+          {
+            "candidate": "Ethan Sanford",
+            "party": "DEM",
+            "votes": 2156
+          }
+        ],
+        "winner_candidate": "Doug Ricks",
+        "winner_party": "REP",
+        "winner_votes": 9092,
+        "runner_up_candidate": "Ethan Sanford",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 2156,
+        "winner_margin_votes": 6936,
+        "winner_margin_pct": 61.6643
       },
       "35": {
         "dem_votes": 6447,
@@ -355,7 +915,27 @@
         "margin": 8595,
         "margin_pct": 39.9972,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Mark Harris",
+            "party": "REP",
+            "votes": 15042
+          },
+          {
+            "candidate": "Marty Rotz Kilhefner",
+            "party": "DEM",
+            "votes": 6447
+          }
+        ],
+        "winner_candidate": "Mark Harris",
+        "winner_party": "REP",
+        "winner_votes": 15042,
+        "runner_up_candidate": "Marty Rotz Kilhefner",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 6447,
+        "winner_margin_votes": 8595,
+        "winner_margin_pct": 39.9972
       },
       "4": {
         "dem_votes": 7422,
@@ -367,7 +947,27 @@
         "margin": 3991,
         "margin_pct": 21.1893,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Ben Toews",
+            "party": "REP",
+            "votes": 11413
+          },
+          {
+            "candidate": "Carissa Brewer",
+            "party": "DEM",
+            "votes": 7422
+          }
+        ],
+        "winner_candidate": "Ben Toews",
+        "winner_party": "REP",
+        "winner_votes": 11413,
+        "runner_up_candidate": "Carissa Brewer",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 7422,
+        "winner_margin_votes": 3991,
+        "winner_margin_pct": 21.1893
       },
       "5": {
         "dem_votes": 5038,
@@ -379,7 +979,27 @@
         "margin": 10882,
         "margin_pct": 51.9229,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Carl J Bjerke",
+            "party": "REP",
+            "votes": 15920
+          },
+          {
+            "candidate": "Adam Chapman",
+            "party": "DEM",
+            "votes": 5038
+          }
+        ],
+        "winner_candidate": "Carl J Bjerke",
+        "winner_party": "REP",
+        "winner_votes": 15920,
+        "runner_up_candidate": "Adam Chapman",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5038,
+        "winner_margin_votes": 10882,
+        "winner_margin_pct": 51.9229
       },
       "6": {
         "dem_votes": 11268,
@@ -391,7 +1011,27 @@
         "margin": 958,
         "margin_pct": 4.0776,
         "winner": "REP",
-        "color": "#cbd5e1"
+        "color": "#cbd5e1",
+        "candidate_results": [
+          {
+            "candidate": "Dan Foreman",
+            "party": "REP",
+            "votes": 12226
+          },
+          {
+            "candidate": "Robin Weldy",
+            "party": "DEM",
+            "votes": 11268
+          }
+        ],
+        "winner_candidate": "Dan Foreman",
+        "winner_party": "REP",
+        "winner_votes": 12226,
+        "runner_up_candidate": "Robin Weldy",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 11268,
+        "winner_margin_votes": 958,
+        "winner_margin_pct": 4.0776
       },
       "7": {
         "dem_votes": 5768,
@@ -403,7 +1043,27 @@
         "margin": 8813,
         "margin_pct": 43.3093,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Cindy Carlson",
+            "party": "REP",
+            "votes": 14581
+          },
+          {
+            "candidate": "Patrice Yeatter",
+            "party": "DEM",
+            "votes": 5768
+          }
+        ],
+        "winner_candidate": "Cindy Carlson",
+        "winner_party": "REP",
+        "winner_votes": 14581,
+        "runner_up_candidate": "Patrice Yeatter",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 5768,
+        "winner_margin_votes": 8813,
+        "winner_margin_pct": 43.3093
       },
       "8": {
         "dem_votes": 0,
@@ -415,7 +1075,22 @@
         "margin": 14948,
         "margin_pct": 100.0,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Christy Zito",
+            "party": "REP",
+            "votes": 14948
+          }
+        ],
+        "winner_candidate": "Christy Zito",
+        "winner_party": "REP",
+        "winner_votes": 14948,
+        "runner_up_candidate": "",
+        "runner_up_party": "",
+        "runner_up_votes": 0,
+        "winner_margin_votes": 14948,
+        "winner_margin_pct": 100.0
       },
       "9": {
         "dem_votes": 4127,
@@ -427,7 +1102,27 @@
         "margin": 10904,
         "margin_pct": 56.9162,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Brandon Shippy",
+            "party": "REP",
+            "votes": 15031
+          },
+          {
+            "candidate": "Janice Martell",
+            "party": "DEM",
+            "votes": 4127
+          }
+        ],
+        "winner_candidate": "Brandon Shippy",
+        "winner_party": "REP",
+        "winner_votes": 15031,
+        "runner_up_candidate": "Janice Martell",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 4127,
+        "winner_margin_votes": 10904,
+        "winner_margin_pct": 56.9162
       }
     }
   }

@@ -24,7 +24,27 @@
         "margin": 142476,
         "margin_pct": 37.9194,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Scott Bedke",
+            "party": "REP",
+            "votes": 259105
+          },
+          {
+            "candidate": "Eric Myricks",
+            "party": "DEM",
+            "votes": 116629
+          }
+        ],
+        "winner_candidate": "Scott Bedke",
+        "winner_party": "REP",
+        "winner_votes": 259105,
+        "runner_up_candidate": "Eric Myricks",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 116629,
+        "winner_margin_votes": 142476,
+        "winner_margin_pct": 37.9194
       },
       "2": {
         "dem_votes": 140735,
@@ -36,7 +56,27 @@
         "margin": 47393,
         "margin_pct": 14.4112,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Scott Bedke",
+            "party": "REP",
+            "votes": 188128
+          },
+          {
+            "candidate": "Eric Myricks",
+            "party": "DEM",
+            "votes": 140735
+          }
+        ],
+        "winner_candidate": "Scott Bedke",
+        "winner_party": "REP",
+        "winner_votes": 188128,
+        "runner_up_candidate": "Eric Myricks",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 140735,
+        "winner_margin_votes": 47393,
+        "winner_margin_pct": 14.4112
       }
     }
   }

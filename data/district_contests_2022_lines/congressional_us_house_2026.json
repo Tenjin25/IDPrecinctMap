@@ -19,7 +19,37 @@
         "margin": 134605,
         "margin_pct": 35.2964,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Russ Fulcher",
+            "party": "REP",
+            "votes": 244717
+          },
+          {
+            "candidate": "Kaylee Peterson",
+            "party": "DEM",
+            "votes": 110112
+          },
+          {
+            "candidate": "Sarah Zabel",
+            "party": "IND",
+            "votes": 23106
+          },
+          {
+            "candidate": "Brendan J. Gomez",
+            "party": "CON",
+            "votes": 3421
+          }
+        ],
+        "winner_candidate": "Russ Fulcher",
+        "winner_party": "REP",
+        "winner_votes": 244717,
+        "runner_up_candidate": "Kaylee Peterson",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 110112,
+        "winner_margin_votes": 134605,
+        "winner_margin_pct": 35.2964
       },
       "2": {
         "dem_votes": 133156,
@@ -31,7 +61,42 @@
         "margin": 37712,
         "margin_pct": 11.4048,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#fb6a4a",
+        "candidate_results": [
+          {
+            "candidate": "Mike Simpson",
+            "party": "REP",
+            "votes": 170868
+          },
+          {
+            "candidate": "Ellie Gilbreath",
+            "party": "DEM",
+            "votes": 133156
+          },
+          {
+            "candidate": "Tripp Charles Hutchinson",
+            "party": "IND",
+            "votes": 11641
+          },
+          {
+            "candidate": "Emre Houser",
+            "party": "IND",
+            "votes": 7857
+          },
+          {
+            "candidate": "Will Johanson",
+            "party": "LIB",
+            "votes": 7145
+          }
+        ],
+        "winner_candidate": "Mike Simpson",
+        "winner_party": "REP",
+        "winner_votes": 170868,
+        "runner_up_candidate": "Ellie Gilbreath",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 133156,
+        "winner_margin_votes": 37712,
+        "winner_margin_pct": 11.4048
       }
     }
   }

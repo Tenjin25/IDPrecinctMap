@@ -24,7 +24,27 @@
         "margin": 160689,
         "margin_pct": 42.9304,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Brandon D Woolf",
+            "party": "REP",
+            "votes": 267495
+          },
+          {
+            "candidate": "Rakesh Mohan",
+            "party": "DEM",
+            "votes": 106806
+          }
+        ],
+        "winner_candidate": "Brandon D Woolf",
+        "winner_party": "REP",
+        "winner_votes": 267495,
+        "runner_up_candidate": "Rakesh Mohan",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 106806,
+        "winner_margin_votes": 160689,
+        "winner_margin_pct": 42.9304
       },
       "2": {
         "dem_votes": 130018,
@@ -36,7 +56,27 @@
         "margin": 65587,
         "margin_pct": 20.142,
         "winner": "REP",
-        "color": "#de2d26"
+        "color": "#de2d26",
+        "candidate_results": [
+          {
+            "candidate": "Brandon D Woolf",
+            "party": "REP",
+            "votes": 195605
+          },
+          {
+            "candidate": "Rakesh Mohan",
+            "party": "DEM",
+            "votes": 130018
+          }
+        ],
+        "winner_candidate": "Brandon D Woolf",
+        "winner_party": "REP",
+        "winner_votes": 195605,
+        "runner_up_candidate": "Rakesh Mohan",
+        "runner_up_party": "DEM",
+        "runner_up_votes": 130018,
+        "winner_margin_votes": 65587,
+        "winner_margin_pct": 20.142
       }
     }
   }

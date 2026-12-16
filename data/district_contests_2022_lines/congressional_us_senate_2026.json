@@ -24,7 +24,37 @@
         "margin": 238069,
         "margin_pct": 62.5482,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#a50f15",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 238069
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 106027
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 26236
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 10285
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 238069,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 106027,
+        "winner_margin_votes": 132042,
+        "winner_margin_pct": 34.6916
       },
       "2": {
         "dem_votes": 0,
@@ -36,7 +66,37 @@
         "margin": 164914,
         "margin_pct": 49.5737,
         "winner": "REP",
-        "color": "#a50f15"
+        "color": "#fcae91",
+        "candidate_results": [
+          {
+            "candidate": "Jim Risch",
+            "party": "REP",
+            "votes": 164914
+          },
+          {
+            "candidate": "Todd Achilles",
+            "party": "IND",
+            "votes": 133395
+          },
+          {
+            "candidate": "Natalie M Fleming",
+            "party": "IND",
+            "votes": 23898
+          },
+          {
+            "candidate": "Matt Loesby",
+            "party": "LIB",
+            "votes": 10457
+          }
+        ],
+        "winner_candidate": "Jim Risch",
+        "winner_party": "REP",
+        "winner_votes": 164914,
+        "runner_up_candidate": "Todd Achilles",
+        "runner_up_party": "IND",
+        "runner_up_votes": 133395,
+        "winner_margin_votes": 31519,
+        "winner_margin_pct": 9.4747
       }
     }
   }
