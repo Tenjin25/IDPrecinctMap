@@ -2722,8 +2722,7 @@ body.focus-active #hover-tooltip[data-context="preview"] {
 
 .vote-counter.minimized .vote-counter-meta,
 .vote-counter.minimized .focus-card,
-.vote-counter.minimized .vote-counter-row,
-.vote-counter.minimized .candidate-vote-row {
+.vote-counter.minimized .vote-counter-row {
   display: none;
 }
 
@@ -7482,29 +7481,13 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     min-width: 0;
   }
 
-  .candidate-vote-row { display: none; }
-  .vote-counter.has-candidate-results .vote-counter-row { display: none; }
-  .vote-counter.has-candidate-results .candidate-vote-row {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-    gap: 8px;
-    min-width: 0;
-  }
-  .vote-counter.minimized .candidate-vote-row { display: none; }
-  .candidate-vote-item .vote-label {
-    white-space: normal;
-    overflow-wrap: anywhere;
-    line-height: 1.25;
-    text-transform: none;
-    letter-spacing: 0;
-    font-size: 12px;
-  }
-  .focus-candidate-bar { display: none; width: 100%; height: 100%; }
-  .vote-counter.has-candidate-results .focus-candidate-bar { display: flex; }
-  .vote-counter.has-candidate-results .focus-bar-head,
-  .vote-counter.has-candidate-results .focus-bar > .focus-bar-segment,
-  .vote-counter.has-candidate-results .focus-bar > .focus-bar-midpoint { display: none; }
-  .focus-candidate-bar > span { display: block; height: 100%; min-width: 0; }
+  .vote-counter.independent-left .vote-item.dem .vote-swatch,
+  .vote-counter.independent-left #dem-share-fill,
+  .vote-counter.independent-left #focus-bar-dem { background: #7c3aed; }
+  .vote-counter.independent-left #dem-label,
+  .vote-counter.independent-left #dem-count,
+  .vote-counter.independent-left #focus-bar-label-dem,
+  .vote-lead[data-party="other"] { color: #7c3aed; }
 
   .vote-item {
     display: grid;
@@ -10614,7 +10597,6 @@ document.addEventListener('DOMContentLoaded', function() {
           <div class="focus-bar-segment other" id="focus-bar-other" style="width:0%;"></div>
           <div class="focus-bar-segment rep" id="focus-bar-rep" style="width:0%;"></div>
           <div class="focus-bar-midpoint" aria-hidden="true"></div>
-          <div class="focus-candidate-bar" id="focus-candidate-bar"></div>
         </div>
       </div>
       <div class="focus-insights" id="focus-insights" aria-label="At a glance"></div>
@@ -10657,7 +10639,6 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="vote-share-track"><span class="vote-share-fill other" id="other-share-fill"></span></div>
       </div>
     </div>
-    <div class="candidate-vote-row" id="candidate-vote-row" aria-label="Candidate results"></div>
   </div>
   </div>
 
@@ -10769,7 +10750,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-15-idaho-senate-opponent-v3';
+    const DATA_CACHE_BUSTER = '2026-12-15-idaho-senate-counter-v4';
     const APP_BUILD_ID = '2026-10-06-mobile-contest-ready-v4';
 
     function withCacheBuster(path) {
@@ -14500,7 +14481,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const repLabelEl = document.getElementById('rep-label');
       const otherLabelEl = document.getElementById('other-label');
       const resolved = resolveVoteCounterCandidates(candidates, meta);
-      const demText = formatVoteCounterCandidateLabel(resolved.demCandidate, 'D', 'Dem');
+      const demText = formatVoteCounterCandidateLabel(resolved.demCandidate, meta?.independentLeft ? 'IND' : 'D', 'Dem');
       const repText = formatVoteCounterCandidateLabel(resolved.repCandidate, 'R', 'Rep');
 
       if (demLabelEl) {
@@ -14634,9 +14615,20 @@ document.addEventListener('DOMContentLoaded', function() {
 
     function updateVoteCounter(demVotes, repVotes, otherVotes = 0, candidates = null, meta = null) {
       const totalVotes = demVotes + repVotes + otherVotes;
+      // Reuse the left card for Achilles only in the Senate counter. Keep source party totals intact.
+      const senate = isCandidateBreakoutContest(meta?.contestType, meta?.year);
+      const outcome = senate && totalVotes ? candidateOutcomeForMeta(meta, totalVotes) : null;
+      const opponent = outcome?.candidateResults.find(item => item.party === 'IND' && item.candidate === 'Todd Achilles');
+      const independentLeft = !!opponent && demVotes === 0 && opponent.votes <= otherVotes;
+      document.getElementById('vote-counter')?.classList.toggle('independent-left', independentLeft);
+      if (independentLeft) {
+        demVotes = opponent.votes;
+        otherVotes -= opponent.votes;
+        candidates = { ...candidates, demCandidate: opponent.candidate };
+        meta = { ...meta, independentLeft, candidateOutcome: outcome };
+      }
       if (totalVotes === 0) {
         updateVoteCounterSummary(0, 0, 0, candidates, meta);
-        renderCandidateVoteBreakdown(null, 0);
         try {
           const demCountEl = document.getElementById('dem-count');
           const repCountEl = document.getElementById('rep-count');
@@ -14676,7 +14668,6 @@ document.addEventListener('DOMContentLoaded', function() {
       document.getElementById('rep-percent').textContent = pctFormatter(repPct, marginPct) + '%';
       document.getElementById('other-percent').textContent = pctFormatter(otherPct, marginPct) + '%';
       updateVoteCounterSummary(demVotes, repVotes, otherVotes, candidates, meta);
-      renderCandidateVoteBreakdown(isCandidateBreakoutContest(meta?.contestType, meta?.year) ? candidateOutcomeForMeta(meta, totalVotes) : null, totalVotes);
 
       showVoteCounter();
     }
@@ -22467,7 +22458,9 @@ document.addEventListener('DOMContentLoaded', function() {
         NaN,
         { precision: isCountyContext ? 'county' : 'default' }
       );
-      const leadDisplayLabel = outcome ? candidateOutcomeLead(outcome) : (winnerCallMeta?.uncontested ? winnerCallMeta.shortLabel : leadLabel);
+      const leadDisplayLabel = outcome?.winner === 'T' ? 'Tie' : outcome && !outcome.runnerUpCandidate ? 'Unopposed' : outcome?.runnerUpCandidate
+        ? (isCountyContext ? formatCountyMarginPctForDisplay : formatMarginPctForDisplay)(outcome.winnerMarginPct) + '%'
+        : (winnerCallMeta?.uncontested ? winnerCallMeta.shortLabel : leadLabel);
 
       winnerEl.textContent = winnerLabel;
       winnerEl.className = `focus-pill-value ${winnerParty}`;
@@ -22482,15 +22475,16 @@ document.addEventListener('DOMContentLoaded', function() {
       barDemLabelEl.textContent = isCountyContext
         ? `${shortCandidateLabel(resolvedCandidates.demCandidate, 'Dem')} ${formatPctForCountyCloseRace(demPct, marginPct)}%`
         : formatFocusBarLabel(resolvedCandidates.demCandidate, demPct, 'Dem', marginPct);
-      barMidLabelEl.textContent = outcome && !['DEM', 'REP'].includes(outcome.runnerUpParty)
-        ? `${shortCandidateLabel(outcome.runnerUpCandidate, 'Other')} ${((outcome.runnerUpVotes / total) * 100).toFixed(2)}%`
-        : '50%';
+      barMidLabelEl.textContent = '50%';
       barRepLabelEl.textContent = isCountyContext
         ? `${shortCandidateLabel(resolvedCandidates.repCandidate, 'Rep')} ${formatPctForCountyCloseRace(repPct, marginPct)}%`
         : formatFocusBarLabel(resolvedCandidates.repCandidate, repPct, 'Rep', marginPct);
       if (totalMetaEl) totalMetaEl.textContent = `${total.toLocaleString()} total votes`;
       if (leadMetaEl) {
-        leadMetaEl.textContent = outcome ? candidateOutcomeLead(outcome) : winnerParty === 'tie'
+        leadMetaEl.textContent = outcome
+          ? (outcome.winner === 'T' ? 'Even race' : outcome.runnerUpCandidate
+            ? outcome.winnerMarginVotes.toLocaleString() + ' vote lead' : 'Unopposed')
+          : winnerParty === 'tie'
           ? 'Even race'
           : (winnerCallMeta?.text || (isCountyContext
             ? compactCountyWinnerMarginLabel(r, d, total, resolvedCandidates.repCandidate, resolvedCandidates.demCandidate)
@@ -33622,8 +33616,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if (!outcome || outcome.winner === 'T') return 'Even race';
       const name = shortCandidateLabel(outcome.winnerCandidate, 'Winner');
       if (!outcome.runnerUpCandidate) return `${name} unopposed`;
-      const runnerUp = shortCandidateLabel(outcome.runnerUpCandidate, 'runner-up');
-      return `${name} +${Number(outcome.winnerMarginPct || 0).toFixed(2)}% over ${runnerUp}`;
+      return `${name} +${Number(outcome.winnerMarginPct || 0).toFixed(2)}%`;
     }
 
     function candidateOtherBucketLabel(outcome) {
@@ -33669,40 +33662,6 @@ document.addEventListener('DOMContentLoaded', function() {
         return `<div class="${rowClass}"><span style="color:${color};font-weight:900;">${escapeHtml(label)}</span>` +
           ` <span style="color:#64748b;">—</span> <strong>${(votes / totalVotes * 100).toFixed(2)}%</strong>` +
           ` <span style="color:#64748b;">(${votes.toLocaleString()})</span></div>`;
-      }).join('');
-    }
-
-    function renderCandidateVoteBreakdown(outcome, totalVotes) {
-      const counter = document.getElementById('vote-counter');
-      const row = document.getElementById('candidate-vote-row');
-      const bar = document.getElementById('focus-candidate-bar');
-      if (!counter || !row || !bar) return;
-      const candidates = senateCandidateDisplayRows(outcome);
-      const candidateTotal = candidates.reduce((sum, item) => sum + Number(item.votes || 0), 0);
-      const useCandidates = totalVotes > 0 && candidates.length > 0 && Math.abs(candidateTotal - totalVotes) < 0.5;
-      counter.classList.toggle('has-candidate-results', useCandidates);
-      if (!useCandidates) {
-        row.replaceChildren();
-        bar.replaceChildren();
-        return;
-      }
-      row.innerHTML = candidates.map(item => {
-        const votes = Number(item.votes || 0);
-        const pct = votes / totalVotes * 100;
-        const color = candidatePartyColor(item.party);
-        const label = item.party === 'OTHER' ? 'Other' : `${item.candidate} (${item.party === 'REP' ? 'R' : (item.party === 'DEM' ? 'D' : item.party)})`;
-        const fullLabel = item.party === 'OTHER' ? 'Other candidates' : `${item.candidate} (${candidatePartyLabel(item.party)})`;
-        return `<div class="vote-item candidate-vote-item" title="${escapeHtml(fullLabel)}">` +
-          `<div class="vote-item-head"><span class="vote-swatch" style="background:${color}"></span><div class="vote-label" style="color:${color}">${escapeHtml(label)}</div></div>` +
-          `<div class="vote-count" style="color:${color}">${votes.toLocaleString()}</div>` +
-          `<div class="vote-percent">${pct.toFixed(2)}%</div>` +
-          `<div class="vote-share-track"><span class="vote-share-fill" style="width:${pct.toFixed(4)}%;background:${color}"></span></div>` +
-          `</div>`;
-      }).join('');
-      bar.innerHTML = candidates.map(item => {
-        const pct = Number(item.votes || 0) / totalVotes * 100;
-        const label = `${item.party === 'OTHER' ? 'Other' : `${item.candidate} (${candidatePartyLabel(item.party)})`}: ${pct.toFixed(2)}%`;
-        return `<span style="width:${pct.toFixed(4)}%;background:${candidatePartyColor(item.party)}" title="${escapeHtml(label)}"></span>`;
       }).join('');
     }
 
